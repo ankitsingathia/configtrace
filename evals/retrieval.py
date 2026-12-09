@@ -56,3 +56,4 @@ if __name__ == "__main__":
     print(f"{scored} answerable (document, rule) pairs")
     print("  ".join(f"recall@{k}: {v:.0%}" for k, v in scores.items()))
     print("no answering clause:", *unanswerable, sep="\n  ")
+    sys.exit(0 if scores[6] == 1.0 else "FAIL: recall@6 below 100%; the agent reads the top 6 clauses")

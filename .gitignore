@@ -5,6 +5,5 @@ __pycache__/
 .pytest_cache/
 data/raw/**/*.pdf
 traces/
-data/clauses/
 reports/
 *.egg-info/

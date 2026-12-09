@@ -32,6 +32,9 @@ from retrieval import ANSWERS, MONEY  # noqa: E402
 DOCS = ["godigit_arogya_sanjeevani_wording", "sbigeneral_arogya_sanjeevani_wording", "iffcotokio_arogya_sanjeevani_wording",
         "bajajallianz_arogya_sanjeevani_wording", "tataaig_arogya_sanjeevani_cis"]
 
+# Deviations already in the published wording (docs/AUDIT_LOG.md), not false alarms.
+REAL_FINDINGS = {("iffcotokio_arogya_sanjeevani_wording", "specific_waiting_months")}
+
 # rule -> (the value inside the stating clause, the wrong value written in its place)
 PLANTS = {
     "ped_waiting_months": (r"expiry of \d+", "expiry of 48"),
@@ -70,7 +73,8 @@ def main():
     for doc in DOCS:
         chunks = read_jsonl(CLAUSES / f"{doc}.jsonl")
         clean = {r["rule"]: r for r in audit_document(doc, chunks, agent, planted)}
-        false_alarms += [f"{doc}: {k} found={r['found']}" for k, r in clean.items() if r["status"] == "deviation"]
+        false_alarms += [f"{doc}: {k} found={r['found']}" for k, r in clean.items()
+                         if r["status"] == "deviation" and (doc, k) not in REAL_FINDINGS]
         for rule_id, row in clean.items():
             if row["status"] != "ok":
                 continue
@@ -89,7 +93,8 @@ def main():
     print(f"detected as deviation: {len(detected)}/{len(results)}"
           f"  (flagged for review in any form: {sum(r['flagged'] for r in results)}/{len(results)})")
     print("missed:", *[f"{r['doc']}: {r['rule']} -> {r['status']} {r['found']}" for r in results if r not in detected], sep="\n  ")
-    print("deviations on clean copies:", *false_alarms, sep="\n  ")
+    print("false alarms on clean copies:", *false_alarms, sep="\n  ")
+    sys.exit(0 if len(detected) == len(results) and not false_alarms else "FAIL: a planted error was missed or a clean rule flagged")
 
 
 if __name__ == "__main__":
