@@ -3,6 +3,25 @@ name = "configtrace"
 version = "0.1.0"
 description = "Checks insurance policy wordings against the regulator's rules, citing the exact clause."
 requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=1.2,<2",
+    "langchain-core>=1.9,<2",
+    "langchain-google-genai>=4.6,<5",
+    "pydantic>=2.14,<3",
+    "pymupdf>=2.2,<3",
+    "pyyaml>=6,<7",
+    "rank-bm25>=0.2.2,<0.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9,<10"]
+
+[project.scripts]
+configtrace-audit = "configtrace.audit:cli"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]

@@ -6,3 +6,5 @@ __pycache__/
 data/raw/**/*.pdf
 traces/
 data/clauses/
+reports/
+*.egg-info/

@@ -4,6 +4,9 @@
 # Quotes are copied from the OCR text of IRDAI's PDF, so they keep its
 # spacing quirks (e.g. "Rs .10,000/-"); the quote check normalises spacing.
 #
+# `read` names the reader in rules.py that pulls the value out of a quote;
+# `search` is what retrieval looks for in the insurer's wording.
+#
 # Where the 2024 framework changed a 2020 term, `in_force` is the 2024 value
 # and `superseded` records the 2020 one. Existing products had to comply by
 # 30 Sep 2024 under the same UIN (sources: master_circular_2024 below), so a
@@ -34,6 +37,8 @@ sources:
 rules:
   - id: ped_waiting_months
     name: Waiting period for pre-existing diseases
+    read: months
+    search: "pre-existing disease PED waiting period excluded until expiry months continuous coverage"
     check: max
     in_force: 36
     unit: months
@@ -47,6 +52,8 @@ rules:
 
   - id: specific_waiting_months
     name: Longest specific waiting period (listed diseases and treatments)
+    read: months
+    search: "specific waiting period listed conditions surgeries treatments excluded months joint replacement"
     check: max
     in_force: 36
     unit: months
@@ -60,6 +67,8 @@ rules:
 
   - id: moratorium_months
     name: Moratorium period
+    read: months
+    search: "moratorium period continuous years months no look back contestable"
     check: max
     in_force: 60
     unit: months
@@ -73,30 +82,38 @@ rules:
 
   - id: room_rent
     name: Room, boarding and nursing
+    read: percent_cap
+    search: "room boarding nursing expenses sum insured maximum per day"
     check: equal
-    in_force: {percent_of_sum_insured: 2, max_per_day_rs: 5000}
+    in_force: {percent: 2, max_rs: 5000}
     source: standard_2020
     page: 4
     quote: "Room, Boarding, Nursing Expenses as provided by the Hospital / Nursing Home up to 2% of the Sum insured subject to maximum of Rs.5000/- per day."
 
   - id: icu
     name: ICU / ICCU
+    read: percent_cap
+    search: "intensive care unit ICU ICCU expenses sum insured maximum per day"
     check: equal
-    in_force: {percent_of_sum_insured: 5, max_per_day_rs: 10000}
+    in_force: {percent: 5, max_rs: 10000}
     source: standard_2020
     page: 4
     quote: "Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expensesup to 5% of sum insured subject to maximum of Rs .10,000/- per day."
 
   - id: cataract
-    name: Cataract limit per eye
+    name: Cataract limit per eye (lower of the two)
+    read: percent_cap
+    search: "cataract treatment sum insured whichever is lower per eye"
     check: equal
-    in_force: {percent_of_sum_insured: 25, max_rs: 40000, rule: lower_of, per: eye}
+    in_force: {percent: 25, max_rs: 40000}
     source: standard_2020
     page: 6
     quote: "The expenses incurred on treatment of Cataract shall be covered up to 25% of Sum insured or Rs.40,000/- whichever is lower, per eye."
 
   - id: copay_percent
     name: Co-payment
+    read: copay
+    search: "co-payment co-pay admissible claim amount"
     check: equal
     in_force: 5
     unit: percent
@@ -106,6 +123,8 @@ rules:
 
   - id: pre_hospitalisation_days
     name: Pre-hospitalisation cover
+    read: days
+    search: "pre-hospitalisation medical expenses days prior to hospitalisation"
     check: equal
     in_force: 30
     unit: days
@@ -115,6 +134,8 @@ rules:
 
   - id: post_hospitalisation_days
     name: Post-hospitalisation cover
+    read: days
+    search: "post-hospitalisation medical expenses days from discharge"
     check: equal
     in_force: 60
     unit: days
@@ -124,6 +145,8 @@ rules:
 
   - id: ambulance_rs
     name: Road ambulance per hospitalisation
+    read: rupees
+    search: "road ambulance maximum per hospitalisation"
     check: equal
     in_force: 2000
     unit: rupees
@@ -134,14 +157,18 @@ rules:
 
   - id: cumulative_bonus
     name: Cumulative bonus
+    read: bonus
+    search: "cumulative bonus increased claim free year maximum sum insured"
     check: equal
-    in_force: {percent_per_claim_free_year: 5, max_percent: 50}
+    in_force: {per_year_percent: 5, max_percent: 50}
     source: standard_2020
     page: 4
     quote: "Sum insured (excluding CB) shall be increased by 5% in respect of each claim free policy year, provided the policy is renewed without a break subject to maximum of 50% of the sum insured ."
 
   - id: entry_age
     name: Entry age of the principal insured
+    read: age_range
+    search: "entry age minimum maximum years principal insured"
     check: equal
     in_force: {min_years: 18, max_years: 65}
     source: standard_2020
@@ -150,6 +177,8 @@ rules:
 
   - id: deductible
     name: Deductibles
+    read: deductible
+    search: "deductible deductibles"
     check: equal
     in_force: none
     source: standard_2020
@@ -158,6 +187,7 @@ rules:
 
   - id: sum_insured_range
     name: Sum insured range
+    search: "sum insured options minimum maximum lakh"
     check: not_checked
     source: sum_insured_2021
     note: >
