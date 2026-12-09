@@ -1,0 +1,167 @@
+# Arogya Sanjeevani: the terms an insurer's policy wording must carry.
+#
+# Each rule cites the IRDAI document, page and exact text it comes from.
+# Quotes are copied from the OCR text of IRDAI's PDF, so they keep its
+# spacing quirks (e.g. "Rs .10,000/-"); the quote check normalises spacing.
+#
+# Where the 2024 framework changed a 2020 term, `in_force` is the 2024 value
+# and `superseded` records the 2020 one. Existing products had to comply by
+# 30 Sep 2024 under the same UIN (sources: master_circular_2024 below), so a
+# product's UIN alone says nothing about whether its wording was updated.
+
+sources:
+  standard_2020:
+    title: Guidelines on Standard Individual Health Insurance Product (with Annexure-1, model policy wording)
+    ref: IRDAI/HLT/REG/CIR/001/01/2020
+    date: 2020-01-01
+    url: https://irdai.gov.in/document-detail?documentId=979361
+    note: Not repealed by the 2024 master circular (absent from all 55 items of its Annexure-6).
+  regulations_2024:
+    title: IRDAI (Insurance Products) Regulations, 2024
+    url: https://irdai.gov.in/document-detail?documentId=4590475
+  master_circular_2024:
+    title: Master Circular on Health Insurance Business
+    ref: IRDAI/HLT/CIR/PRO/84/5/2024
+    date: 2024-05-29
+    url: https://irdai.gov.in/document-detail?documentId=5161143
+    quote: "The existing products which are not complying with the IRDAI (Insurance Products) Regulations 2024 and this Master Circular shall be modified on or before 30.09.2024."
+  sum_insured_2021:
+    title: Modification in Guidelines on Standard Individual Health Insurance Product
+    ref: IRDAI/HLT/REG/CIR/051/03/2021
+    date: 2021-03-18
+    note: Repealed by the 2024 master circular (Annexure-6, item 28).
+
+rules:
+  - id: ped_waiting_months
+    name: Waiting period for pre-existing diseases
+    check: max
+    in_force: 36
+    unit: months
+    source: regulations_2024
+    quote: "Waiting period for pre - existing diseases disclosed by the persons to be insured, shall be maximum up to 36 months of continuous c overage under the Health Insurance policy."
+    superseded:
+      value: 48
+      source: standard_2020
+      page: 16
+      quote: "shall be excluded until the expiry of 48 months of continuous coverage after the date of inception of the first policy with us."
+
+  - id: specific_waiting_months
+    name: Longest specific waiting period (listed diseases and treatments)
+    check: max
+    in_force: 36
+    unit: months
+    source: regulations_2024
+    quote: "“Specific waiting period” means a period up to 36 months from the commencement of a health insurance policy during which period specified diseases/treatments (except due to an accident) are not covered."
+    superseded:
+      value: 48
+      source: standard_2020
+      page: 7
+      quote: "B.48 Months waiting period 21. Treatment for joint replacement unless arising from accident 22.Age-related Osteoarthritis & Osteoporosis"
+
+  - id: moratorium_months
+    name: Moratorium period
+    check: max
+    in_force: 60
+    unit: months
+    source: regulations_2024
+    quote: "After completion of sixty continuous months of coverage (including portability and migration) in health insurance pol icy, no policy and claim shall be contestable by the insurer on grounds of non - disclosure, misrepresentation, except on grounds of established fraud ."
+    superseded:
+      value: 96
+      source: standard_2020
+      page: 20
+      quote: "After completion of eight continuous years under this policy no look back would be applied."
+
+  - id: room_rent
+    name: Room, boarding and nursing
+    check: equal
+    in_force: {percent_of_sum_insured: 2, max_per_day_rs: 5000}
+    source: standard_2020
+    page: 4
+    quote: "Room, Boarding, Nursing Expenses as provided by the Hospital / Nursing Home up to 2% of the Sum insured subject to maximum of Rs.5000/- per day."
+
+  - id: icu
+    name: ICU / ICCU
+    check: equal
+    in_force: {percent_of_sum_insured: 5, max_per_day_rs: 10000}
+    source: standard_2020
+    page: 4
+    quote: "Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expensesup to 5% of sum insured subject to maximum of Rs .10,000/- per day."
+
+  - id: cataract
+    name: Cataract limit per eye
+    check: equal
+    in_force: {percent_of_sum_insured: 25, max_rs: 40000, rule: lower_of, per: eye}
+    source: standard_2020
+    page: 6
+    quote: "The expenses incurred on treatment of Cataract shall be covered up to 25% of Sum insured or Rs.40,000/- whichever is lower, per eye."
+
+  - id: copay_percent
+    name: Co-payment
+    check: equal
+    in_force: 5
+    unit: percent
+    source: standard_2020
+    page: 6
+    quote: "Fixed Co-pay of 5% shall be applicable across all the ages"
+
+  - id: pre_hospitalisation_days
+    name: Pre-hospitalisation cover
+    check: equal
+    in_force: 30
+    unit: days
+    source: standard_2020
+    page: 4
+    quote: "Pre-Hospitalisation medical expenses incurred for a period of 30 days prior to the date of hospitalisation shall be admissible."
+
+  - id: post_hospitalisation_days
+    name: Post-hospitalisation cover
+    check: equal
+    in_force: 60
+    unit: days
+    source: standard_2020
+    page: 4
+    quote: "Post Hospitalisation medical expenses incurred for a period of 60 days from the date of discharge from the hospital, following an admissible claim shall be included ."
+
+  - id: ambulance_rs
+    name: Road ambulance per hospitalisation
+    check: equal
+    in_force: 2000
+    unit: rupees
+    source: standard_2020
+    page: 4
+    quote: "Expenses incurred on road Ambulance subject to a maximum of Rs.200O/- per hospitalisation."
+    note: The OCR reads the last zero as the letter O; the printed figure is Rs.2000.
+
+  - id: cumulative_bonus
+    name: Cumulative bonus
+    check: equal
+    in_force: {percent_per_claim_free_year: 5, max_percent: 50}
+    source: standard_2020
+    page: 4
+    quote: "Sum insured (excluding CB) shall be increased by 5% in respect of each claim free policy year, provided the policy is renewed without a break subject to maximum of 50% of the sum insured ."
+
+  - id: entry_age
+    name: Entry age of the principal insured
+    check: equal
+    in_force: {min_years: 18, max_years: 65}
+    source: standard_2020
+    page: 6
+    quote: "Minimum entry age shall be 18 years for principal insured and maximum age at entry shall be 65"
+
+  - id: deductible
+    name: Deductibles
+    check: equal
+    in_force: none
+    source: standard_2020
+    page: 4
+    quote: "No deductibles are permitted in this product."
+
+  - id: sum_insured_range
+    name: Sum insured range
+    check: not_checked
+    source: sum_insured_2021
+    note: >
+      The 2021 circular (Rs 50,000 to Rs 10 lakh, multiples of Rs 50,000) was repealed
+      by the 2024 master circular, and the 2020 range (Rs 1 to 5 lakh) had already been
+      widened. No in-force figure is confirmed, so this rule reports what each insurer
+      states without judging it.

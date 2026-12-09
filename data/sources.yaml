@@ -1,0 +1,37 @@
+# Where every document came from. The PDFs themselves are not committed;
+# each is public on the issuer's own site.
+
+irdai:
+  - file: irdai_2024-05-29_master_circular_health_insurance_business_en.pdf
+    url: https://irdai.gov.in/document-detail?documentId=5161143
+  - file: irdai_2020-07-07_guidelines_standard_product_jul2020.pdf
+    url: https://irdai.gov.in/document-detail?documentId=848662
+  - file: irdai_2021-03-18_modification_standard_product.pdf
+    url: https://irdai.gov.in/document-detail?documentId=397024
+  - file: irdai_2020-01-24_guidelines_standard_individual_health_product.pdf
+    url: https://irdai.gov.in/document-detail?documentId=393394
+    note: IRDAI's copy is truncated (0 readable pages). The full 46-page copy is documentId 979361, read in-browser.
+  - name: Guidelines on Standard Individual Health Insurance Product (full, with Annexure-1)
+    url: https://irdai.gov.in/document-detail?documentId=979361
+  - name: IRDAI (Insurance Products) Regulations, 2024
+    url: https://irdai.gov.in/document-detail?documentId=4590475
+  - name: Annexures to the 2024 master circular (Annexure-6, repealed circulars)
+    url: https://irdai.gov.in/document-detail?documentId=4942918
+
+insurers:
+  - file: bajajallianz_arogya_sanjeevani_wording.pdf
+    url: https://bajajallianz.com/download-documents/health-insurance/Health-PW/Arogya-Sanjeevani-Policy_PW.pdf
+  - file: godigit_arogya_sanjeevani_wording.pdf
+    url: https://www.godigit.com/content/dam/godigit/directportal/en/downloads/health/policy-wordings-arogya-sanjeevani-policy-go-digit.pdf
+  - file: iffcotokio_arogya_sanjeevani_wording.pdf
+    url: https://www.iffcotokio.co.in/content/dam/iffcotokio/iffco-pdf/policy-wordings-arogya-sanjeevani-policy.pdf
+  - file: liberty_arogya_sanjeevani_wording.pdf
+    url: https://www.libertyinsurance.in/Docx/Arogya Sanjeevani Policy, LGI - Policy Wording.pdf
+  - file: liberty_arogya_sanjeevani_cis_with_wording_2024-04-01.pdf
+    url: https://www.libertyinsurance.in/Docx/AROGYA SANJEEVANI POLICY LIBERTY GENERAL INSURANCE LTD CIS with wordings Effective from 01-04-2024.pdf
+  - file: sbigeneral_arogya_sanjeevani_wording.pdf
+    url: https://content.sbigeneral.in/uploads/a8569c2af0dc4605a34e527dc7c8dd0e.pdf
+  - file: sbigeneral_arogya_sanjeevani_doc2.pdf
+    url: https://content.sbigeneral.in/uploads/17e307c5769542a8b05d3f969bcbd9a6.pdf
+  - file: tataaig_arogya_sanjeevani_cis.pdf
+    url: https://www.tataaig.com/s3/Arogya_Sanjeevani_Policy_CIS_41101f1f7d.PDF
