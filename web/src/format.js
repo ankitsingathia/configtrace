@@ -2,8 +2,8 @@
 const rupees = (n) => `₹${n.toLocaleString("en-IN")}`;
 
 const FORMAT = {
-  months: (v) => (Array.isArray(v) ? `${v.join(" / ")} months` : `${v} months`),
-  days: (v) => `${v} days`,
+  months: (v) => `${[].concat(v).join(" / ")} months`,
+  days: (v) => `${[].concat(v).join(" / ")} days`,
   copay: (v) => `${v}%`,
   rupees: (v) => rupees(v),
   percent_cap: (v) => `${v.percent}% of sum insured, max ${rupees(v.max_rs)}`,
@@ -30,6 +30,7 @@ export function cellValue(rule, finding) {
   if (finding.status === "not_checked") return "–";
   if (v == null) return "?";
   if (rule.read === "months") return String(Math.max(...v));
+  if (rule.read === "days") return [].concat(v).join("/");
   if (rule.read === "percent_cap") return `${v.percent}%`;
   if (rule.read === "bonus") return `${v.per_year_percent}/${v.max_percent}`;
   if (rule.read === "age_range") return `${v.min_years}–${v.max_years}`;

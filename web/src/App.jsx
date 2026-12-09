@@ -33,6 +33,7 @@ export default function App() {
       </section>
 
       <Method />
+      <PlantedEval />
       <footer className="foot">
         Audited {data.generated}. Findings describe documents reachable on insurers' websites. They do not show
         which wording governs a policy sold today, or how any insurer settles claims. Sources: IRDAI and each
@@ -54,7 +55,7 @@ function Summary() {
       <Stat value={`${withDeviation.size} of ${audited.size}`} label="posted documents carry a replaced or contradictory term" strong />
       <Stat value={data.findings.filter((f) => f.needs_review).length} label="findings sent to a person, each with its quote and page" />
       <Stat value={recall == null ? "–" : `${Math.round(recall * 100)}%`} label="of rule-stating clauses reach the model (search recall, top 6)" />
-      <Stat value={planted ? `${detected} / ${planted.length}` : "pending"} label={planted ? "planted wrong values caught in the test set" : "planted-error test: built, first run not done yet"} />
+      <Stat value={planted ? `${detected} / ${planted.length}` : "pending"} label={planted ? "planted wrong values reported as deviations (details below)" : "planted-error test: built, first run not done yet"} />
     </dl>
   );
 }
@@ -166,6 +167,38 @@ function Detail({ finding }) {
       )}
       {rule.note && <p className="muted">{rule.note}</p>}
     </aside>
+  );
+}
+
+function PlantedEval() {
+  const run = data.evals.planted;
+  if (!run) return null;
+  const n = run.results.length;
+  const deviations = run.results.filter((r) => r.status === "deviation").length;
+  const reviewed = run.results.filter((r) => r.flagged).length;
+  const falseAlarms = run.clean_deviations.length;
+  const rows = [
+    ["Wrong values planted into up-to-date wordings", n],
+    ["Reported as a deviation", `${deviations} (recall ${Math.round((deviations / n) * 100)}%)`],
+    ["Not a deviation, but sent to a person", reviewed - deviations],
+    ["Passed with no review", n - reviewed],
+    ["Clean rules reported as a deviation (false alarms)", falseAlarms],
+  ];
+  return (
+    <section className="method">
+      <h2>Planted-error test</h2>
+      <table className="evals">
+        <tbody>
+          {rows.map(([label, value]) => (
+            <tr key={label}><th scope="row">{label}</th><td>{value}</td></tr>
+          ))}
+        </tbody>
+      </table>
+      <p className="evals-note">
+        Value swaps in real wordings, replayed from recorded model answers on every push. They test reading and
+        comparing, not every way a wording can be wrong. Method and caveats are in the project README.
+      </p>
+    </section>
   );
 }
 

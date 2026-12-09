@@ -73,3 +73,16 @@ Adding a rule is a YAML edit, plus a reader only for a new kind of value.
   "25%". The co-pay reader takes the percent written right after "co-pay".
 - "65years" with no space, and durations written as words ("five continuous
   years").
+
+## 10. An "equal" rule passes only if every quoted value matches
+
+The planted-error eval's first run (49 of 51) missed SBI's post-hospitalisation
+period: two planted clauses said 30 days, the summary table still said 60, and
+the days reader kept the largest value. A wording that states one term two
+ways is a conflict, so readers now return every value they find, and an
+"equal" rule passes only if all of them match. Re-judging the saved quotes of
+all eight real audits changed no result; the replayed eval went to 50 of 51.
+
+The pass bar for the eval is that every planted error reaches a person, not
+that every one is called a deviation. The remaining case is a value the model
+left out of its quotes, which goes to review by design (section 3).

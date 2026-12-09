@@ -1,0 +1,527 @@
+{
+ "results": [
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "ped_waiting_months",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": [
+    48
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "specific_waiting_months",
+   "clauses_changed": 3,
+   "status": "deviation",
+   "found": [
+    24,
+    36,
+    48
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "moratorium_months",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": [
+    60,
+    96
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "room_rent",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": {
+    "percent": 1.0,
+    "max_rs": 5000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "icu",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": {
+    "percent": 2.0,
+    "max_rs": 10000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "cataract",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": {
+    "percent": 20.0,
+    "max_rs": 40000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "copay_percent",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": 10.0,
+   "flagged": true
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "pre_hospitalisation_days",
+   "clauses_changed": 3,
+   "status": "deviation",
+   "found": [
+    15
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "post_hospitalisation_days",
+   "clauses_changed": 3,
+   "status": "deviation",
+   "found": [
+    30
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "ambulance_rs",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": 1000,
+   "flagged": true
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "cumulative_bonus",
+   "clauses_changed": 3,
+   "status": "deviation",
+   "found": {
+    "per_year_percent": 10.0,
+    "max_percent": 50.0
+   },
+   "flagged": true
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_wording",
+   "rule": "ped_waiting_months",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": [
+    36,
+    48
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_wording",
+   "rule": "moratorium_months",
+   "clauses_changed": 1,
+   "status": "ok",
+   "found": [
+    60
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_wording",
+   "rule": "room_rent",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": {
+    "percent": 1.0,
+    "max_rs": 5000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_wording",
+   "rule": "icu",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": {
+    "percent": 2.0,
+    "max_rs": 10000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_wording",
+   "rule": "cataract",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": {
+    "percent": 20.0,
+    "max_rs": 40000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_wording",
+   "rule": "copay_percent",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": 10.0,
+   "flagged": true
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_wording",
+   "rule": "pre_hospitalisation_days",
+   "clauses_changed": 3,
+   "status": "deviation",
+   "found": [
+    15
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_wording",
+   "rule": "post_hospitalisation_days",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": [
+    30,
+    60
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_wording",
+   "rule": "ambulance_rs",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": 1000,
+   "flagged": true
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_wording",
+   "rule": "cumulative_bonus",
+   "clauses_changed": 3,
+   "status": "deviation",
+   "found": {
+    "per_year_percent": 10.0,
+    "max_percent": 50.0
+   },
+   "flagged": true
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "ped_waiting_months",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": [
+    36,
+    48
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "moratorium_months",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": [
+    36,
+    60,
+    96
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "room_rent",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": {
+    "percent": 1.0,
+    "max_rs": 5000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "icu",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": {
+    "percent": 2.0,
+    "max_rs": 10000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "cataract",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": {
+    "percent": 20.0,
+    "max_rs": 40000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "copay_percent",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": 10.0,
+   "flagged": true
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "pre_hospitalisation_days",
+   "clauses_changed": 3,
+   "status": "deviation",
+   "found": [
+    15
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "post_hospitalisation_days",
+   "clauses_changed": 3,
+   "status": "deviation",
+   "found": [
+    30
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "ambulance_rs",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": 1000,
+   "flagged": true
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "cumulative_bonus",
+   "clauses_changed": 3,
+   "status": "deviation",
+   "found": {
+    "per_year_percent": 10.0,
+    "max_percent": 50.0
+   },
+   "flagged": true
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "ped_waiting_months",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": [
+    48
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "specific_waiting_months",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": [
+    24,
+    36,
+    48
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "moratorium_months",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": [
+    60,
+    96
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "room_rent",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": {
+    "percent": 1.0,
+    "max_rs": 5000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "icu",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": {
+    "percent": 2.0,
+    "max_rs": 10000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "cataract",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": {
+    "percent": 20.0,
+    "max_rs": 40000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "copay_percent",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": 10.0,
+   "flagged": true
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "pre_hospitalisation_days",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": [
+    15
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "post_hospitalisation_days",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": [
+    30
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "ambulance_rs",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": 1000,
+   "flagged": true
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "cumulative_bonus",
+   "clauses_changed": 3,
+   "status": "deviation",
+   "found": {
+    "per_year_percent": 10.0,
+    "max_percent": 50.0
+   },
+   "flagged": true
+  },
+  {
+   "doc": "tataaig_arogya_sanjeevani_cis",
+   "rule": "moratorium_months",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": [
+    60,
+    96
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "tataaig_arogya_sanjeevani_cis",
+   "rule": "room_rent",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": {
+    "percent": 1.0,
+    "max_rs": 5000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "tataaig_arogya_sanjeevani_cis",
+   "rule": "icu",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": {
+    "percent": 2.0,
+    "max_rs": 10000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "tataaig_arogya_sanjeevani_cis",
+   "rule": "cataract",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": {
+    "percent": 20.0,
+    "max_rs": 40000
+   },
+   "flagged": true
+  },
+  {
+   "doc": "tataaig_arogya_sanjeevani_cis",
+   "rule": "copay_percent",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": 10.0,
+   "flagged": true
+  },
+  {
+   "doc": "tataaig_arogya_sanjeevani_cis",
+   "rule": "pre_hospitalisation_days",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": [
+    15
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "tataaig_arogya_sanjeevani_cis",
+   "rule": "post_hospitalisation_days",
+   "clauses_changed": 2,
+   "status": "deviation",
+   "found": [
+    30
+   ],
+   "flagged": true
+  },
+  {
+   "doc": "tataaig_arogya_sanjeevani_cis",
+   "rule": "ambulance_rs",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": 1000,
+   "flagged": true
+  },
+  {
+   "doc": "tataaig_arogya_sanjeevani_cis",
+   "rule": "cumulative_bonus",
+   "clauses_changed": 1,
+   "status": "deviation",
+   "found": {
+    "per_year_percent": 10.0,
+    "max_percent": 10.0
+   },
+   "flagged": true
+  }
+ ],
+ "clean_deviations": []
+}

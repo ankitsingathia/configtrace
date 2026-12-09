@@ -15,6 +15,7 @@ import os
 import sys
 from pathlib import Path
 
+from langchain_core.rate_limiters import InMemoryRateLimiter
 from langchain_google_genai import ChatGoogleGenerativeAI
 
 from .agent import Quotes, build_agent, finding
@@ -28,8 +29,11 @@ CLAUSES, REPORTS = ROOT / "data" / "clauses", ROOT / "reports" / "audit"
 
 def make_llm():
     model = os.environ.get("CONFIGTRACE_MODEL", "gemini-2.5-flash")
-    # One retry layer only (the client's own backoff), so a spent quota fails in seconds, not minutes.
-    return ChatGoogleGenerativeAI(model=model, max_retries=3, timeout=60).with_structured_output(Quotes)
+    # Pace requests under the per-minute quota (free tier: 15) rather than retrying after a 429.
+    # One retry layer only (the client's own backoff), so a spent daily quota fails in seconds, not minutes.
+    rpm = float(os.environ.get("CONFIGTRACE_RPM", "12"))
+    limiter = InMemoryRateLimiter(requests_per_second=rpm / 60, max_bucket_size=1)
+    return ChatGoogleGenerativeAI(model=model, max_retries=3, timeout=60, rate_limiter=limiter).with_structured_output(Quotes)
 
 
 def audit_document(doc: str, chunks: list[Chunk], agent, rules, concurrency: int = 4) -> list[dict]:

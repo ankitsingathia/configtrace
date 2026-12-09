@@ -76,7 +76,7 @@ def read_months(text: str) -> list[int] | None:
 
 READERS: dict[str, Callable[[str], object]] = {
     "months": read_months,
-    "days": lambda t: max(_ints(r"\b(\d{1,3})\s*days?\b", t), default=None),
+    "days": lambda t: sorted(set(_ints(r"\b(\d{1,3})\s*days?\b", t))) or None,
     # The percent written right after "co-pay": merged table cells can put other percentages first.
     "copay": lambda t: float(m.group(1)) if (m := re.search(r"co-?pay\w*\W+(?:of\s+)?(\d{1,3}(?:\.\d+)?)\s*%", t, re.I)) else None,
     "rupees": lambda t: next(iter(_rupees(t)), None),
@@ -103,5 +103,7 @@ def judge(rule: Rule, quotes: list[str]) -> Verdict:
     found = READERS[rule.read](" ".join(quotes)) if quotes else None
     if found is None:
         return Verdict("unreadable", None, rule.in_force)
-    ok = max(found) <= rule.in_force if rule.check == "max" else found == rule.in_force
+    values = found if isinstance(found, list) else [found]
+    # "equal" passes only if every stated value matches: 30 days in one clause and 60 in another is a conflict.
+    ok = max(values) <= rule.in_force if rule.check == "max" else all(v == rule.in_force for v in values)
     return Verdict("ok" if ok else "deviation", found, rule.in_force)

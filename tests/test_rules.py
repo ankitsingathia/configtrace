@@ -23,7 +23,7 @@ def test_quote_check_ignores_spacing_but_not_words():
     ("months", "After completion of eight continuous years under this policy", [96]),
     ("months", "within 30 days ... sixty continuous months", [60]),
     ("months", "After completion of five continuous years of coverage", [60]),
-    ("days", "for a period of 30 days prior to the date of hospitalisation", 30),
+    ("days", "for a period of 30 days prior to the date of hospitalisation", [30]),
     ("percent_cap", "up to 2% of the Sum insured subject to maximum of Rs.5000/- per day", {"percent": 2, "max_rs": 5000}),
     ("percent_cap", "up to 5% of sum insured subject to maximum of Rs .10,000/- per day", {"percent": 5, "max_rs": 10000}),
     ("rupees", "road ambulance subject to a maximum of ₹ 2,000 per hospitalisation", 2000),
@@ -49,4 +49,7 @@ def test_judging():
     assert (v.status, v.found) == ("deviation", [24, 36, 48])
     assert judge(RULES["room_rent"], ["up to 1% of the Sum insured subject to maximum of Rs.5000/- per day"]).status == "deviation"
     assert judge(RULES["copay_percent"], []).status == "unreadable"
+    # Found by the planted-error eval: two clauses say 30 days, the summary table says 60.
+    v = judge(RULES["post_hospitalisation_days"], ["for a fixed period of 30 days", "Post For 60 days from the date of discharge"])
+    assert (v.status, v.found) == ("deviation", [30, 60])
     assert judge(RULES["sum_insured_range"], ["Rs 50,000 to Rs 10 lakh"]).status == "not_checked"
