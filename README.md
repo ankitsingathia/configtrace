@@ -34,7 +34,7 @@ claims. Every finding links to the PDF at the page quoted. Working notes:
 ## How a finding is made
 
 ```mermaid
-flowchart LR
+flowchart TD
   PDF["Insurer PDF"] --> ING["ingest<br/>clause split, reading order"]
   ING --> CL[("clauses")]
   RB[("rulebook.yaml<br/>14 IRDAI rules")] --> RET
