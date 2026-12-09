@@ -35,7 +35,7 @@ value written another way. The agent pass will check every rule.
 
 - It flags any "48 months", so a reader must confirm each hit is a waiting
   period. All hits above were confirmed by reading the clause.
-- Liberty's policy wording is laid out in two columns; the PDF's reading
-  order interleaves them, so some clause labels there are off (a PED
-  definition appears under clause 3.31). Column-aware extraction is on the
-  list.
+- Liberty's policy wording stores its text out of order, which first put
+  its clauses under wrong numbers. Fixed: reading order is now chosen per
+  document (docs/DECISIONS.md, 7), and Liberty's terms cite clauses 6.1, 6.3
+  and 8.

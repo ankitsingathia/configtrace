@@ -45,18 +45,27 @@ insurers.
 ## 6. Clause splitting with a block fallback
 
 Wordings are split at their own clause numbers (6.1, 6.3 ...) so a finding
-cites the clause an insurer would recognise. Table-style documents (Bajaj,
-Tata) have too few numbered lines and fall back to PDF text blocks. Known
-limit: Liberty's two-column layout interleaves columns, so some clause labels
-there are wrong; the quotes and page numbers are still right.
+cites the clause an insurer would recognise. Documents with too few numbered
+lines (Tata's information sheet) fall back to PDF text blocks.
 
-## 7. Rules live in YAML, not code
+## 7. Reading order chosen per document, by measurement
+
+Liberty's wording first came out with clause numbers out of order (its PED
+clause cited as 3.31, its moratorium as 7.18). It was not a two-column layout,
+as first assumed: every block spans the page, but the PDF stores them out of
+order. Sorting blocks by position fixes Liberty (backward steps in clause
+numbering: 23 of 76 -> 1 of 110) and lets Bajaj be split by clause (8 numbered
+lines -> 121), but breaks SBI's wording, which has real columns (117 numbered
+lines -> 30). So `ingest.read_pages` reads both orders and keeps the one whose
+clause numbers run in order. Liberty's terms now cite clauses 6.1, 6.3 and 8.
+
+## 8. Rules live in YAML, not code
 
 Each rule in `data/rulebook.yaml` names its source, page, exact IRDAI quote,
 the reader that extracts its value and the words retrieval searches for.
 Adding a rule is a YAML edit, plus a reader only for a new kind of value.
 
-## 8. Real PDF quirks handled in the readers, each with a test
+## 9. Real PDF quirks handled in the readers, each with a test
 
 - SBI's wording prints the rupee sign in the old Rupee Foradian font, which
   extracts as a backtick ("`5000/-").

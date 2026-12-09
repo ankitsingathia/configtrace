@@ -43,9 +43,23 @@ class Chunk:
 
 
 def read_pages(path: str | Path) -> list[str]:
-    """Plain text of each page, in order (page 1 is index 0)."""
+    """Plain text of each page (page 1 is index 0), in the better of two reading orders.
+
+    Some PDFs store text blocks out of order (Liberty's wording), which sorting
+    by position fixes; sorting scrambles documents with real columns (SBI's).
+    So both are read, and the one whose clause numbers run in order wins.
+    """
     with pymupdf.open(path) as doc:
-        return [page.get_text() for page in doc]
+        stored = [page.get_text() for page in doc]
+        by_position = [page.get_text(sort=True) for page in doc]
+    return max(stored, by_position, key=clauses_in_order)  # a tie keeps the stored order
+
+
+def clauses_in_order(pages: list[str]) -> int:
+    """How many times a numbered clause (6.1, 6.3 ...) is followed by a higher one."""
+    numbers = [tuple(map(int, m.group(1).split("."))) for page in pages for line in page.splitlines()
+               if (m := CLAUSE_LINE.match(line)) and "." in m.group(1)]
+    return sum(b > a for a, b in zip(numbers, numbers[1:]))
 
 
 def read_blocks(path: str | Path) -> list[tuple[int, str]]:

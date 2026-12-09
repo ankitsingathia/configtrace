@@ -1,4 +1,5 @@
 from configtrace.ingest import (
+    clauses_in_order,
     MAX_CHARS, CLAUSE_LINE, count_numbered_lines, split_by_block, split_by_clause,
 )
 
@@ -55,3 +56,9 @@ def test_spacing_is_normalised():
 
 def test_count_numbered_lines():
     assert count_numbered_lines(["1. one thing\ntext\n2.1 another"]) == 2
+
+
+def test_reading_order_is_judged_by_clause_numbers():
+    scrambled = ["3.21. Hospitalisation\n3.16. Disclosure\n3.17. Emergency care"]
+    in_order = ["3.16. Disclosure\n3.17. Emergency care\n3.21. Hospitalisation"]
+    assert clauses_in_order(in_order) == 2 and clauses_in_order(scrambled) == 1
