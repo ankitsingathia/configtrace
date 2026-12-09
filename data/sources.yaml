@@ -35,10 +35,12 @@ insurers:
     insurer: Liberty General
     kind: Policy wording
     url: https://www.libertyinsurance.in/Docx/Arogya Sanjeevani Policy, LGI - Policy Wording.pdf
+    note: "Reachable at this address but not linked from Liberty's site, whose download page lists only a file labelled Withdrawn (checked 9 Dec 2026)."
   - file: liberty_arogya_sanjeevani_cis_with_wording_2024-04-01.pdf
     insurer: Liberty General
     kind: CIS + wording, 01-04-2024
     url: https://www.libertyinsurance.in/Docx/AROGYA SANJEEVANI POLICY LIBERTY GENERAL INSURANCE LTD CIS with wordings Effective from 01-04-2024.pdf
+    note: "Reachable at this address but not linked from Liberty's site, whose download page lists only a file labelled Withdrawn (checked 9 Dec 2026)."
   - file: sbigeneral_arogya_sanjeevani_wording.pdf
     insurer: SBI General
     kind: Policy wording
@@ -47,6 +49,7 @@ insurers:
     insurer: SBI General
     kind: CIS + wording
     url: https://content.sbigeneral.in/uploads/17e307c5769542a8b05d3f969bcbd9a6.pdf
+    note: "SBI also posts an updated policy wording, audited here separately."
   - file: tataaig_arogya_sanjeevani_cis.pdf
     insurer: Tata AIG
     kind: Customer information sheet

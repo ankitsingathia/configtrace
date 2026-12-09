@@ -12,23 +12,43 @@ months to 36 and the moratorium from eight years to five (60 months).
 Existing products had to comply by 30 September 2024 while keeping their old
 UIN, so a product's UIN says nothing about whether its wording was updated.
 
-ConfigTrace read the Arogya Sanjeevani wordings that six insurers publish:
+ConfigTrace read eight Arogya Sanjeevani documents that six insurers have
+posted publicly:
 
 | Insurer | Document | Result |
 |---|---|---|
-| Liberty General | policy wording, and CIS with wording dated 01-04-2024 | both still carry the 2020 terms: PED 48 months, specific waiting 24/48, moratorium eight years |
-| SBI General | CIS with wording | the same three 2020 terms; SBI's main policy wording is updated |
+| Liberty General | policy wording, and CIS with wording dated 01-04-2024 | both carry the 2020 terms: PED 48 months, specific waiting 24/48, moratorium eight years |
+| SBI General | CIS with wording | the same three 2020 terms; SBI also posts an updated policy wording |
 | IFFCO-Tokio | policy wording, clause 6.3 | contradicts itself: "24/36 months" above a list headed "ii. 48 Months waiting period" |
-| Go Digit, Bajaj Allianz, Tata AIG | | checked terms match the rules |
+| Go Digit, Bajaj Allianz, SBI General (policy wording), Tata AIG | | no replaced terms found |
 
-These are statements about published documents, not about how any insurer
-settles claims. Every finding links to the insurer's PDF at the page quoted.
-Working notes: [docs/AUDIT_LOG.md](docs/AUDIT_LOG.md).
+**What this does and does not show.** These are documents reachable on the
+insurers' websites in December 2026. Neither Liberty file is linked from
+Liberty's site (its download page lists only a file labelled "Withdrawn"),
+and SBI posts an updated wording beside its older document. So the findings
+say that outdated or contradictory wordings are publicly posted; they do not
+show which wording governs a policy sold today, or how any insurer settles
+claims. Every finding links to the PDF at the page quoted. Working notes:
+[docs/AUDIT_LOG.md](docs/AUDIT_LOG.md).
 
 ## How a finding is made
 
-```
-PDF -> clauses -> BM25 search -> Gemini quotes -> quote check -> value read and compared in code
+```mermaid
+flowchart LR
+  PDF["Insurer PDF"] --> ING["ingest<br/>clause split, reading order"]
+  ING --> CL[("clauses")]
+  RB[("rulebook.yaml<br/>14 IRDAI rules")] --> RET
+  subgraph AGENT["LangGraph agent: one run per document and rule"]
+    RET["retrieve<br/>BM25, top 6"] --> EXT["extract<br/>Gemini copies quotes"]
+    EXT --> VER{"verify<br/>word for word?"}
+    VER -- "rejected, retry left" --> EXT
+    VER --> JUD["judge<br/>code reads the value<br/>and compares"]
+  end
+  CL --> RET
+  JUD --> REP["report row<br/>status, quotes, pages"]
+  REP -- "deviation, unreadable<br/>or value left out" --> HR["needs human review"]
+  REP --> EXP["export"] --> WEB["static React page"]
+  MCP["MCP server<br/>4 tools"] -. "calls" .-> AGENT
 ```
 
 1. **Split.** Each wording is split at its own clause numbers, so a finding
@@ -51,12 +71,17 @@ before it: [docs/DECISIONS.md](docs/DECISIONS.md).
 | What | Result | How |
 |---|---|---|
 | Clause stating each rule reaches the model | 100% at top 6 (91 document-rule pairs) | `evals/retrieval.py` |
-| Planted wrong values caught | run pending | `evals/planted.py`: 52 wrong values written into 5 up-to-date wordings |
+| Planted wrong values caught | **not run yet** | `evals/planted.py`: 52 wrong values written into 5 up-to-date wordings |
 | Agree with a plain keyword scan on stale terms | all 4 flagged documents | `evals/baseline_scan.py` |
 
-CI runs the unit tests and both evals on every push. Model answers are
-recorded, so the planted-error eval replays without an API key and fails if
-any planted error is missed.
+What runs where, today:
+
+- **On every push (CI):** the unit tests (agent flow tested with a scripted
+  model, no API calls) and the retrieval eval, which fails below 100%.
+- **Built, first run pending:** the planted-error eval. Its first run calls
+  Gemini and records every answer in `evals/recordings/`. Once those are
+  committed, CI replays them with no API key and fails on any miss or false
+  alarm. Until then the CI step is skipped, and no detection rate is claimed.
 
 ## The rulebook
 

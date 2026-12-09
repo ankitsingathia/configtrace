@@ -222,49 +222,57 @@
    "id": "bajajallianz_arogya_sanjeevani_wording",
    "insurer": "Bajaj Allianz",
    "kind": "Policy wording",
-   "url": "https://bajajallianz.com/download-documents/health-insurance/Health-PW/Arogya-Sanjeevani-Policy_PW.pdf"
+   "url": "https://bajajallianz.com/download-documents/health-insurance/Health-PW/Arogya-Sanjeevani-Policy_PW.pdf",
+   "note": null
   },
   {
    "id": "godigit_arogya_sanjeevani_wording",
    "insurer": "Go Digit",
    "kind": "Policy wording",
-   "url": "https://www.godigit.com/content/dam/godigit/directportal/en/downloads/health/policy-wordings-arogya-sanjeevani-policy-go-digit.pdf"
+   "url": "https://www.godigit.com/content/dam/godigit/directportal/en/downloads/health/policy-wordings-arogya-sanjeevani-policy-go-digit.pdf",
+   "note": null
   },
   {
    "id": "iffcotokio_arogya_sanjeevani_wording",
    "insurer": "IFFCO-Tokio",
    "kind": "Policy wording",
-   "url": "https://www.iffcotokio.co.in/content/dam/iffcotokio/iffco-pdf/policy-wordings-arogya-sanjeevani-policy.pdf"
+   "url": "https://www.iffcotokio.co.in/content/dam/iffcotokio/iffco-pdf/policy-wordings-arogya-sanjeevani-policy.pdf",
+   "note": null
   },
   {
    "id": "liberty_arogya_sanjeevani_wording",
    "insurer": "Liberty General",
    "kind": "Policy wording",
-   "url": "https://www.libertyinsurance.in/Docx/Arogya Sanjeevani Policy, LGI - Policy Wording.pdf"
+   "url": "https://www.libertyinsurance.in/Docx/Arogya Sanjeevani Policy, LGI - Policy Wording.pdf",
+   "note": "Reachable at this address but not linked from Liberty's site, whose download page lists only a file labelled Withdrawn (checked 9 Dec 2026)."
   },
   {
    "id": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
    "insurer": "Liberty General",
    "kind": "CIS + wording, 01-04-2024",
-   "url": "https://www.libertyinsurance.in/Docx/AROGYA SANJEEVANI POLICY LIBERTY GENERAL INSURANCE LTD CIS with wordings Effective from 01-04-2024.pdf"
+   "url": "https://www.libertyinsurance.in/Docx/AROGYA SANJEEVANI POLICY LIBERTY GENERAL INSURANCE LTD CIS with wordings Effective from 01-04-2024.pdf",
+   "note": "Reachable at this address but not linked from Liberty's site, whose download page lists only a file labelled Withdrawn (checked 9 Dec 2026)."
   },
   {
    "id": "sbigeneral_arogya_sanjeevani_wording",
    "insurer": "SBI General",
    "kind": "Policy wording",
-   "url": "https://content.sbigeneral.in/uploads/a8569c2af0dc4605a34e527dc7c8dd0e.pdf"
+   "url": "https://content.sbigeneral.in/uploads/a8569c2af0dc4605a34e527dc7c8dd0e.pdf",
+   "note": null
   },
   {
    "id": "sbigeneral_arogya_sanjeevani_doc2",
    "insurer": "SBI General",
    "kind": "CIS + wording",
-   "url": "https://content.sbigeneral.in/uploads/17e307c5769542a8b05d3f969bcbd9a6.pdf"
+   "url": "https://content.sbigeneral.in/uploads/17e307c5769542a8b05d3f969bcbd9a6.pdf",
+   "note": "SBI also posts an updated policy wording, audited here separately."
   },
   {
    "id": "tataaig_arogya_sanjeevani_cis",
    "insurer": "Tata AIG",
    "kind": "Customer information sheet",
-   "url": "https://www.tataaig.com/s3/Arogya_Sanjeevani_Policy_CIS_41101f1f7d.PDF"
+   "url": "https://www.tataaig.com/s3/Arogya_Sanjeevani_Policy_CIS_41101f1f7d.PDF",
+   "note": null
   }
  ],
  "findings": [
@@ -4028,7 +4036,7 @@
   "retrieval": {
    "pairs": 91,
    "recall_at_k": {
-    "3": 1.0,
+    "3": 0.989010989010989,
     "6": 1.0,
     "10": 1.0
    },

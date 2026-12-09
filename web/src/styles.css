@@ -81,6 +81,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; }
 .detail h2 { font-size: 24px; margin: 10px 0 4px; }
 .detail h3 { font-size: 15px; margin: 24px 0 10px; padding-top: 14px; border-top: 1px solid var(--rule); }
 .detail-doc { margin: 0; color: var(--muted); }
+.doc-note { margin: 8px 0 0; padding: 8px 10px; background: var(--paper); border: 1px dashed var(--rule); font-size: 13px; color: #3a362d; }
 .badge { display: inline-block; margin: 0; padding: 4px 9px; font: 600 11px/1 var(--mono); text-transform: uppercase; letter-spacing: .06em; }
 .badge-deviation { background: var(--red); color: #fff; }
 .badge-unreadable { background: var(--amber-soft); color: var(--amber); }

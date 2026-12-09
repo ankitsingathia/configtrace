@@ -28,7 +28,8 @@ def _json(path: Path):
 
 def build() -> dict:
     book, sources = _yaml("rulebook.yaml"), _yaml("sources.yaml")
-    documents = [{"id": Path(s["file"]).stem, "insurer": s["insurer"], "kind": s["kind"], "url": s["url"]}
+    documents = [{"id": Path(s["file"]).stem, "insurer": s["insurer"], "kind": s["kind"], "url": s["url"],
+                  "note": s.get("note")}
                  for s in sources["insurers"]]
     findings = [json.loads(line) for d in documents if (REPORTS / f"{d['id']}.jsonl").exists()
                 for line in (REPORTS / f"{d['id']}.jsonl").read_text(encoding="utf-8").splitlines()]

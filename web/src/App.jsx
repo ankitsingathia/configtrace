@@ -16,12 +16,12 @@ export default function App() {
     <div className="page">
       <header className="masthead">
         <p className="eyebrow">ConfigTrace · IRDAI compliance audit</p>
-        <h1>Are Arogya Sanjeevani wordings still on the 2020 terms?</h1>
+        <h1>Do publicly posted Arogya Sanjeevani wordings still carry the 2020 terms?</h1>
         <p className="lede">
           IRDAI's 2024 rules cut waiting periods from 48 to 36 months and the moratorium from eight years to
-          five. Insurers had to update by 30 Sep 2024 under the same UIN. Every published policy wording below
-          was read clause by clause: the model only quotes, each quote is checked word for word against the
-          PDF, and the value is compared with the rule in code.
+          five. Insurers had to update by 30 Sep 2024 under the same UIN. Every document below is posted on an
+          insurer's website and was read clause by clause: the model only quotes, each quote is checked word for
+          word against the PDF, and the value is compared with the rule in code.
         </p>
       </header>
 
@@ -34,8 +34,9 @@ export default function App() {
 
       <Method />
       <footer className="foot">
-        Audited {data.generated}. Statements are about published documents, not about how any insurer settles
-        claims. Sources: IRDAI and each insurer's own website.
+        Audited {data.generated}. Findings describe documents reachable on insurers' websites. They do not show
+        which wording governs a policy sold today, or how any insurer settles claims. Sources: IRDAI and each
+        insurer's own website.
       </footer>
     </div>
   );
@@ -50,10 +51,10 @@ function Summary() {
 
   return (
     <dl className="summary">
-      <Stat value={`${withDeviation.size} of ${audited.size}`} label="audited wordings carry a superseded or wrong term" strong />
+      <Stat value={`${withDeviation.size} of ${audited.size}`} label="posted documents carry a replaced or contradictory term" strong />
       <Stat value={data.findings.filter((f) => f.needs_review).length} label="findings sent to a person, each with its quote and page" />
       <Stat value={recall == null ? "–" : `${Math.round(recall * 100)}%`} label="of rule-stating clauses reach the model (search recall, top 6)" />
-      <Stat value={planted ? `${detected} / ${planted.length}` : "pending"} label="planted wrong values caught in the test set" />
+      <Stat value={planted ? `${detected} / ${planted.length}` : "pending"} label={planted ? "planted wrong values caught in the test set" : "planted-error test: built, first run not done yet"} />
     </dl>
   );
 }
@@ -128,6 +129,7 @@ function Detail({ finding }) {
       <p className={`badge badge-${finding.status}`}>{STATUS[finding.status]}</p>
       <h2>{rule.name}</h2>
       <p className="detail-doc">{doc.insurer} · {doc.kind}</p>
+      {doc.note && <p className="doc-note">{doc.note}</p>}
 
       <dl className="compare">
         <div><dt>The wording says</dt><dd>{formatValue(rule, finding.found)}</dd></div>
