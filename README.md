@@ -3,7 +3,10 @@
 Checks Indian health insurance policy wordings against the regulator's rules
 and cites the exact clause behind every finding.
 
-**Live audit:** https://configtrace.onrender.com
+**Live audit:** https://configtrace.onrender.com (free hosting: the first load can take
+up to a minute while it wakes; the recording below shows the same page)
+
+![50-second walk-through: the findings matrix, IFFCO's contradictory clause with its quotes, a Liberty finding with its document note, a matching cell, and the planted-error results](docs/demo.gif)
 
 ## What it found
 
