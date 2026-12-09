@@ -7,3 +7,5 @@ data/raw/**/*.pdf
 traces/
 reports/
 *.egg-info/
+web/node_modules/
+web/dist/

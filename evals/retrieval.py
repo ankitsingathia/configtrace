@@ -6,6 +6,7 @@ Pairs where no clause in the document answers are reported, not scored.
 
     python evals/retrieval.py
 """
+import json
 import re
 import sys
 from pathlib import Path
@@ -56,4 +57,7 @@ if __name__ == "__main__":
     print(f"{scored} answerable (document, rule) pairs")
     print("  ".join(f"recall@{k}: {v:.0%}" for k, v in scores.items()))
     print("no answering clause:", *unanswerable, sep="\n  ")
+    out = ROOT / "evals" / "results" / "retrieval.json"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps({"pairs": scored, "recall_at_k": scores, "unanswerable": unanswerable}, indent=1), encoding="utf-8")
     sys.exit(0 if scores[6] == 1.0 else "FAIL: recall@6 below 100%; the agent reads the top 6 clauses")

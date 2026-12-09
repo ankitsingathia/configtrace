@@ -1,0 +1,4053 @@
+{
+ "generated": "2026-12-09",
+ "sources": {
+  "standard_2020": {
+   "title": "Guidelines on Standard Individual Health Insurance Product (with Annexure-1, model policy wording)",
+   "ref": "IRDAI/HLT/REG/CIR/001/01/2020",
+   "date": "2020-01-01",
+   "url": "https://irdai.gov.in/document-detail?documentId=979361",
+   "note": "Not repealed by the 2024 master circular (absent from all 55 items of its Annexure-6)."
+  },
+  "regulations_2024": {
+   "title": "IRDAI (Insurance Products) Regulations, 2024",
+   "url": "https://irdai.gov.in/document-detail?documentId=4590475"
+  },
+  "master_circular_2024": {
+   "title": "Master Circular on Health Insurance Business",
+   "ref": "IRDAI/HLT/CIR/PRO/84/5/2024",
+   "date": "2024-05-29",
+   "url": "https://irdai.gov.in/document-detail?documentId=5161143",
+   "quote": "The existing products which are not complying with the IRDAI (Insurance Products) Regulations 2024 and this Master Circular shall be modified on or before 30.09.2024."
+  },
+  "sum_insured_2021": {
+   "title": "Modification in Guidelines on Standard Individual Health Insurance Product",
+   "ref": "IRDAI/HLT/REG/CIR/051/03/2021",
+   "date": "2021-03-18",
+   "note": "Repealed by the 2024 master circular (Annexure-6, item 28)."
+  }
+ },
+ "rules": [
+  {
+   "id": "ped_waiting_months",
+   "name": "Waiting period for pre-existing diseases",
+   "read": "months",
+   "search": "pre-existing disease PED waiting period excluded until expiry months continuous coverage",
+   "check": "max",
+   "in_force": 36,
+   "unit": "months",
+   "source": "regulations_2024",
+   "quote": "Waiting period for pre - existing diseases disclosed by the persons to be insured, shall be maximum up to 36 months of continuous c overage under the Health Insurance policy.",
+   "superseded": {
+    "value": 48,
+    "source": "standard_2020",
+    "page": 16,
+    "quote": "shall be excluded until the expiry of 48 months of continuous coverage after the date of inception of the first policy with us."
+   }
+  },
+  {
+   "id": "specific_waiting_months",
+   "name": "Longest specific waiting period (listed diseases and treatments)",
+   "read": "months",
+   "search": "specific waiting period listed conditions surgeries treatments excluded months joint replacement",
+   "check": "max",
+   "in_force": 36,
+   "unit": "months",
+   "source": "regulations_2024",
+   "quote": "“Specific waiting period” means a period up to 36 months from the commencement of a health insurance policy during which period specified diseases/treatments (except due to an accident) are not covered.",
+   "superseded": {
+    "value": 48,
+    "source": "standard_2020",
+    "page": 7,
+    "quote": "B.48 Months waiting period 21. Treatment for joint replacement unless arising from accident 22.Age-related Osteoarthritis & Osteoporosis"
+   }
+  },
+  {
+   "id": "moratorium_months",
+   "name": "Moratorium period",
+   "read": "months",
+   "search": "moratorium period continuous years months no look back contestable",
+   "check": "max",
+   "in_force": 60,
+   "unit": "months",
+   "source": "regulations_2024",
+   "quote": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance pol icy, no policy and claim shall be contestable by the insurer on grounds of non - disclosure, misrepresentation, except on grounds of established fraud .",
+   "superseded": {
+    "value": 96,
+    "source": "standard_2020",
+    "page": 20,
+    "quote": "After completion of eight continuous years under this policy no look back would be applied."
+   }
+  },
+  {
+   "id": "room_rent",
+   "name": "Room, boarding and nursing",
+   "read": "percent_cap",
+   "search": "room boarding nursing expenses sum insured maximum per day",
+   "check": "equal",
+   "in_force": {
+    "percent": 2,
+    "max_rs": 5000
+   },
+   "source": "standard_2020",
+   "page": 4,
+   "quote": "Room, Boarding, Nursing Expenses as provided by the Hospital / Nursing Home up to 2% of the Sum insured subject to maximum of Rs.5000/- per day."
+  },
+  {
+   "id": "icu",
+   "name": "ICU / ICCU",
+   "read": "percent_cap",
+   "search": "intensive care unit ICU ICCU expenses sum insured maximum per day",
+   "check": "equal",
+   "in_force": {
+    "percent": 5,
+    "max_rs": 10000
+   },
+   "source": "standard_2020",
+   "page": 4,
+   "quote": "Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expensesup to 5% of sum insured subject to maximum of Rs .10,000/- per day."
+  },
+  {
+   "id": "cataract",
+   "name": "Cataract limit per eye (lower of the two)",
+   "read": "percent_cap",
+   "search": "cataract treatment sum insured whichever is lower per eye",
+   "check": "equal",
+   "in_force": {
+    "percent": 25,
+    "max_rs": 40000
+   },
+   "source": "standard_2020",
+   "page": 6,
+   "quote": "The expenses incurred on treatment of Cataract shall be covered up to 25% of Sum insured or Rs.40,000/- whichever is lower, per eye."
+  },
+  {
+   "id": "copay_percent",
+   "name": "Co-payment",
+   "read": "copay",
+   "search": "co-payment co-pay admissible claim amount",
+   "check": "equal",
+   "in_force": 5,
+   "unit": "percent",
+   "source": "standard_2020",
+   "page": 6,
+   "quote": "Fixed Co-pay of 5% shall be applicable across all the ages"
+  },
+  {
+   "id": "pre_hospitalisation_days",
+   "name": "Pre-hospitalisation cover",
+   "read": "days",
+   "search": "pre-hospitalisation medical expenses days prior to hospitalisation",
+   "check": "equal",
+   "in_force": 30,
+   "unit": "days",
+   "source": "standard_2020",
+   "page": 4,
+   "quote": "Pre-Hospitalisation medical expenses incurred for a period of 30 days prior to the date of hospitalisation shall be admissible."
+  },
+  {
+   "id": "post_hospitalisation_days",
+   "name": "Post-hospitalisation cover",
+   "read": "days",
+   "search": "post-hospitalisation medical expenses days from discharge",
+   "check": "equal",
+   "in_force": 60,
+   "unit": "days",
+   "source": "standard_2020",
+   "page": 4,
+   "quote": "Post Hospitalisation medical expenses incurred for a period of 60 days from the date of discharge from the hospital, following an admissible claim shall be included ."
+  },
+  {
+   "id": "ambulance_rs",
+   "name": "Road ambulance per hospitalisation",
+   "read": "rupees",
+   "search": "road ambulance maximum per hospitalisation",
+   "check": "equal",
+   "in_force": 2000,
+   "unit": "rupees",
+   "source": "standard_2020",
+   "page": 4,
+   "quote": "Expenses incurred on road Ambulance subject to a maximum of Rs.200O/- per hospitalisation.",
+   "note": "The OCR reads the last zero as the letter O; the printed figure is Rs.2000."
+  },
+  {
+   "id": "cumulative_bonus",
+   "name": "Cumulative bonus",
+   "read": "bonus",
+   "search": "cumulative bonus increased claim free year maximum sum insured",
+   "check": "equal",
+   "in_force": {
+    "per_year_percent": 5,
+    "max_percent": 50
+   },
+   "source": "standard_2020",
+   "page": 4,
+   "quote": "Sum insured (excluding CB) shall be increased by 5% in respect of each claim free policy year, provided the policy is renewed without a break subject to maximum of 50% of the sum insured ."
+  },
+  {
+   "id": "entry_age",
+   "name": "Entry age of the principal insured",
+   "read": "age_range",
+   "search": "entry age minimum maximum years principal insured",
+   "check": "equal",
+   "in_force": {
+    "min_years": 18,
+    "max_years": 65
+   },
+   "source": "standard_2020",
+   "page": 6,
+   "quote": "Minimum entry age shall be 18 years for principal insured and maximum age at entry shall be 65"
+  },
+  {
+   "id": "deductible",
+   "name": "Deductibles",
+   "read": "deductible",
+   "search": "deductible deductibles",
+   "check": "equal",
+   "in_force": "none",
+   "source": "standard_2020",
+   "page": 4,
+   "quote": "No deductibles are permitted in this product."
+  },
+  {
+   "id": "sum_insured_range",
+   "name": "Sum insured range",
+   "search": "sum insured options minimum maximum lakh",
+   "check": "not_checked",
+   "source": "sum_insured_2021",
+   "note": "The 2021 circular (Rs 50,000 to Rs 10 lakh, multiples of Rs 50,000) was repealed by the 2024 master circular, and the 2020 range (Rs 1 to 5 lakh) had already been widened. No in-force figure is confirmed, so this rule reports what each insurer states without judging it.\n"
+  }
+ ],
+ "documents": [
+  {
+   "id": "bajajallianz_arogya_sanjeevani_wording",
+   "insurer": "Bajaj Allianz",
+   "kind": "Policy wording",
+   "url": "https://bajajallianz.com/download-documents/health-insurance/Health-PW/Arogya-Sanjeevani-Policy_PW.pdf"
+  },
+  {
+   "id": "godigit_arogya_sanjeevani_wording",
+   "insurer": "Go Digit",
+   "kind": "Policy wording",
+   "url": "https://www.godigit.com/content/dam/godigit/directportal/en/downloads/health/policy-wordings-arogya-sanjeevani-policy-go-digit.pdf"
+  },
+  {
+   "id": "iffcotokio_arogya_sanjeevani_wording",
+   "insurer": "IFFCO-Tokio",
+   "kind": "Policy wording",
+   "url": "https://www.iffcotokio.co.in/content/dam/iffcotokio/iffco-pdf/policy-wordings-arogya-sanjeevani-policy.pdf"
+  },
+  {
+   "id": "liberty_arogya_sanjeevani_wording",
+   "insurer": "Liberty General",
+   "kind": "Policy wording",
+   "url": "https://www.libertyinsurance.in/Docx/Arogya Sanjeevani Policy, LGI - Policy Wording.pdf"
+  },
+  {
+   "id": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "insurer": "Liberty General",
+   "kind": "CIS + wording, 01-04-2024",
+   "url": "https://www.libertyinsurance.in/Docx/AROGYA SANJEEVANI POLICY LIBERTY GENERAL INSURANCE LTD CIS with wordings Effective from 01-04-2024.pdf"
+  },
+  {
+   "id": "sbigeneral_arogya_sanjeevani_wording",
+   "insurer": "SBI General",
+   "kind": "Policy wording",
+   "url": "https://content.sbigeneral.in/uploads/a8569c2af0dc4605a34e527dc7c8dd0e.pdf"
+  },
+  {
+   "id": "sbigeneral_arogya_sanjeevani_doc2",
+   "insurer": "SBI General",
+   "kind": "CIS + wording",
+   "url": "https://content.sbigeneral.in/uploads/17e307c5769542a8b05d3f969bcbd9a6.pdf"
+  },
+  {
+   "id": "tataaig_arogya_sanjeevani_cis",
+   "insurer": "Tata AIG",
+   "kind": "Customer information sheet",
+   "url": "https://www.tataaig.com/s3/Arogya_Sanjeevani_Policy_CIS_41101f1f7d.PDF"
+  }
+ ],
+ "findings": [
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "ped_waiting_months",
+   "status": "ok",
+   "found": [
+    36
+   ],
+   "expected": 36,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "6.1. Pre-Existing Diseases (Code- Excl01)",
+     "clause": "p6-b2",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "text": "a. Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first Policy with us.",
+     "clause": "p6-b2",
+     "pages": [
+      6,
+      6
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "specific_waiting_months",
+   "status": "ok",
+   "found": [
+    24,
+    36
+   ],
+   "expected": 36,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "i. 24 Months waiting period",
+     "clause": "p6-b4",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "text": "ii. 36 Months waiting period",
+     "clause": "p6-b5",
+     "pages": [
+      6,
+      6
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "moratorium_months",
+   "status": "ok",
+   "found": [
+    60
+   ],
+   "expected": 60,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "8. Moratorium Period: After completion of sixty continuous months of coverage (including portability and migration) no look back would be applied.",
+     "clause": "p8-b3",
+     "pages": [
+      8,
+      8
+     ]
+    },
+    {
+     "text": "This period of sixty months is called as moratorium period.",
+     "clause": "p8-b3",
+     "pages": [
+      8,
+      8
+     ]
+    },
+    {
+     "text": "The moratorium would be applicable for the sums insured of the first policy and wherever, the sum insured is enhanced, completion of sixty continuous months would be applicable from the date of enhancement of sums insured only on the enhanced limits.",
+     "clause": "p8-b3",
+     "pages": [
+      8,
+      8
+     ]
+    },
+    {
+     "text": "After the expiry of Moratorium Period no claim under this policy shall be contestable except for proven fraud and permanent exclusions specified in the policy contract.",
+     "clause": "p8-b3",
+     "pages": [
+      8,
+      8
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "room_rent",
+   "status": "ok",
+   "found": {
+    "percent": 2.0,
+    "max_rs": 5000
+   },
+   "expected": {
+    "percent": 2,
+    "max_rs": 5000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "i. Room Rent, Boarding, Nursing Expenses all-inclusive as provided by the Hospital/Nursing Home up to 2% of the sum insured subject to maximum of Rs.5000/-, per day.",
+     "clause": "p5-b1",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "text": "1. Room Rent, Boarding, Nursing Expenses all inclusive as provided by the Hospital/Nursing Home up to 2% of the sum insured subject to maximum of Rs.5000/-, per day.",
+     "clause": "p14-b2",
+     "pages": [
+      14,
+      14
+     ]
+    },
+    {
+     "text": "3.53. Room Rent means the amount charged by a Hospital towards Room and Boarding expenses and shall include the associated medical expenses.",
+     "clause": "p4-b3",
+     "pages": [
+      4,
+      4
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "icu",
+   "status": "ok",
+   "found": {
+    "percent": 5.0,
+    "max_rs": 10000
+   },
+   "expected": {
+    "percent": 5,
+    "max_rs": 10000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "ii. Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expenses up to 5% of the sum insured subject to maximum of Rs.10,000/, per day.",
+     "clause": "p5-b1",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "text": "3.35. Intensive Care Unit means an identified section, ward or wing of a Hospital which is under the constant supervision of a dedicated Medical Practitioner(s), and which is specially equipped for the continuous monitoring and treatment of patients who are in acritical condition, or require life support facilities and where the level of care and supervision is considerably more sophisticated and intensive than in the ordinary and other wards.",
+     "clause": "p3-b4",
+     "pages": [
+      3,
+      3
+     ]
+    },
+    {
+     "text": "3.36. ICU (Intensive Care Unit) Charges means the amount charged by a Hospital towards ICU expenses on a per day basis which shall include the expenses for ICU bed, general medical support services provided to any ICU patient including monitoring devices, critical care nursing and intensivist charges.",
+     "clause": "p3-b4",
+     "pages": [
+      3,
+      3
+     ]
+    },
+    {
+     "text": "2. In case of admission to a room/ICU/ICCU at rates exceeding the aforesaid limits, there imbursement/payment of all other expenses incurred at the Hospital, with the exception of cost of medicines, shall be effected in the same proportion as the admissible rate per day bears to the actual rate per day of Room Rent/ICU/ICCU charges.",
+     "clause": "p5-b2",
+     "pages": [
+      5,
+      5
+     ]
+    }
+   ],
+   "rejected_quotes": 1,
+   "attempts": 2
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "cataract",
+   "status": "ok",
+   "found": {
+    "percent": 25.0,
+    "max_rs": 40000
+   },
+   "expected": {
+    "percent": 25,
+    "max_rs": 40000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "4.3. Cataract Treatment The Company shall indemnify Medical Expenses incurred for treatment of Cataract, subject to a limit of 25% of Sum Insured or Rs.40,000/, whichever is lower, per each eye in one Policy Year.",
+     "clause": "p5-b2",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "text": "Cataract Treatment Up to25%ofSuminsured orRs.40,000/-, whichever is lower, per eye, undergone Policy Year.",
+     "clause": "p14-b2",
+     "pages": [
+      14,
+      14
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "copay_percent",
+   "status": "ok",
+   "found": 5.0,
+   "expected": 5,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "9.3 Co-payment Each and every claim under the Certificate of Insurance shall be subject to a Copayment of 5% applicable to claim amount admissible and payable as per the terms and conditions of the Certificate of Insurance read with Group Policy. The amount payable shall be after deduction of the copayment.",
+     "clause": "p9-b3",
+     "pages": [
+      9,
+      9
+     ]
+    },
+    {
+     "text": "3.12. Co-payment means a cost sharing requirement under a health insurance policy/Certificate of Insurance that provides that the Insured Beneficiary will bear a specified percentage of the admissible claims amount. A co-payment does not reduce the Sum Insured.",
+     "clause": "p2-b1",
+     "pages": [
+      2,
+      2
+     ]
+    },
+    {
+     "text": "Co Pay 5% co pay on all claims",
+     "clause": "p14-b3",
+     "pages": [
+      14,
+      14
+     ]
+    },
+    {
+     "text": "Provided further that, any amount payable under the Certificate of Insurance shall be subject to the terms of coverage(including any co- pay, sub limits), exclusions, conditions and definitions contained herein.",
+     "clause": "p1-b2",
+     "pages": [
+      1,
+      1
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "pre_hospitalisation_days",
+   "status": "ok",
+   "found": 30,
+   "expected": 30,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "Pre Hospitalisation For 30 days prior to the date of hospitalization",
+     "clause": "p14-b2",
+     "pages": [
+      14,
+      14
+     ]
+    },
+    {
+     "text": "The Company shall indemnify Pre-Hospitalization Medical Expenses incurred, related to an admissible Hospitalization requiring Inpatient Care, forafixedperiodof30dayspriortothedateofadmissibleHospitalizationcoveredundertheCertificateofInsurance.",
+     "clause": "p5-b3",
+     "pages": [
+      5,
+      5
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "post_hospitalisation_days",
+   "status": "ok",
+   "found": 60,
+   "expected": 60,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "4.5. Post Hospitalisation The Company shall indemnify Post Hospitalization Medical Expenses incurred, related to an admissible Hospitalization requiring Inpatient Care, for a fixed period of 60 days from the date of discharge from the Hospital, following an admissible Hospitalization covered under the Certificate of Insurance.",
+     "clause": "p5-b3",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "text": "3.48. Post-Hospitalisation Medical Expenses means medical expenses incurred during predefined number of days immediately after the Insured Beneficiary is discharged from the Hospital provided that: i. Such Medical Expenses are for the same condition for which the Insured Beneficiary’s Hospitalisation was required, and ii. The inpatient Hospitalisation claim for such Hospitalisation is admissible by the Insurance Company.",
+     "clause": "p4-b2",
+     "pages": [
+      4,
+      4
+     ]
+    },
+    {
+     "text": "Post Hospitalisation For 60 days from the date of discharge from the Hospital",
+     "clause": "p14-b2",
+     "pages": [
+      14,
+      14
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "ambulance_rs",
+   "status": "ok",
+   "found": 2000,
+   "expected": 2000,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "v. Expenses incurred on road ambulance subject to a maximum of Rs.2000/- per Hospitalisation.",
+     "clause": "p5-b1",
+     "pages": [
+      5,
+      5
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "cumulative_bonus",
+   "status": "ok",
+   "found": {
+    "per_year_percent": 5.0,
+    "max_percent": 50.0
+   },
+   "expected": {
+    "per_year_percent": 5,
+    "max_percent": 50
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "Cumulative Bonus will be increased by 5% in respect of each claim free Policy Year (no claims are reported), provided the Certificate of Insurance is renewed with the company without a break subject to maximum of 50% of the sum insured under the current Policy Year.",
+     "clause": "p5-b5",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "text": "If a claim is made in any particular year, the cumulative bonus accrued shall be reduced at the same rate at which it has accrued.",
+     "clause": "p5-b5",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "text": "However sum insured will be maintained and will not be reduced in the Policy Year.",
+     "clause": "p5-b5",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "text": "Cumulative bonus Increase in the sum insured by 5% in respect of each claim free year subject to a maximum of 50% of SI.",
+     "clause": "p14-b3",
+     "pages": [
+      14,
+      14
+     ]
+    },
+    {
+     "text": "In the event of claim the cumulative bonus shall be reduced at the same rate.",
+     "clause": "p14-b3",
+     "pages": [
+      14,
+      14
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "entry_age",
+   "status": "ok",
+   "found": {
+    "min_years": 18,
+    "max_years": 65
+   },
+   "expected": {
+    "min_years": 18,
+    "max_years": 65
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "Policy can be availed by persons between the age of 18 years and 65years, as Proposer.",
+     "clause": "p14-b1",
+     "pages": [
+      14,
+      14
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "deductible",
+   "status": "unreadable",
+   "found": null,
+   "expected": "none",
+   "unquoted": [],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "and copay and deductible and under which",
+     "clause": "p2-b5",
+     "pages": [
+      2,
+      2
+     ]
+    },
+    {
+     "text": "The policies would however be subject to all limits, sub limits, co- payments, deductibles as per the policy contract",
+     "clause": "p8-b3",
+     "pages": [
+      8,
+      8
+     ]
+    },
+    {
+     "text": "Sum Insured, Deductible, condition(s), exclusions and or endorsement(s),",
+     "clause": "p2-b0",
+     "pages": [
+      2,
+      2
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "bajajallianz_arogya_sanjeevani_wording",
+   "rule": "sum_insured_range",
+   "status": "not_checked",
+   "found": null,
+   "expected": null,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "ped_waiting_months",
+   "status": "ok",
+   "found": [
+    36
+   ],
+   "expected": 36,
+   "unquoted": [
+    24
+   ],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "a) Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36months of continuous coverage after the date of inception of the first policy with us.",
+     "clause": "3~3",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "d) Coverage under the policy after the expiry of 36 months for any pre-existing disease is subject to the same being declared at the time of application and accepted by us.",
+     "clause": "3~3",
+     "pages": [
+      6,
+      9
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "specific_waiting_months",
+   "status": "ok",
+   "found": [
+    24,
+    36
+   ],
+   "expected": 36,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "3. Specific Waiting Period: (Code- Excl02)",
+     "clause": "3~3",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "a) Expenses related to the treatment of the following listed conditions, surgeries/treatments shall be excluded until the expiry of 24/36 months of continuous coverage, as may be the case after the date of inception of the first policy with the insurer. This exclusion shall not be applicable for claims arising due to an accident.",
+     "clause": "3~3",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "41. Specific waiting period means a period up to 36 months from the commencement of a health insurance policy during which period specified diseases/treatments (except due to an accident) are not covered. On completion of the period, diseases/treatments shall be covered provided the policy has been continuously renewed without any break.",
+     "clause": "41",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "text": "i. 24 Months waiting period",
+     "clause": "3~4",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "ii. 36Months waiting period",
+     "clause": "3~4",
+     "pages": [
+      6,
+      9
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "moratorium_months",
+   "status": "ok",
+   "found": [
+    60
+   ],
+   "expected": 60,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "14. Moratorium Period",
+     "clause": "6~4",
+     "pages": [
+      12,
+      16
+     ]
+    },
+    {
+     "text": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no policy and claim shall be contestable by the insurer on grounds of non-disclosure, misrepresentation, except on grounds of established fraud.",
+     "clause": "6~4",
+     "pages": [
+      12,
+      16
+     ]
+    },
+    {
+     "text": "This period of sixty continuous months is called as moratorium period.",
+     "clause": "6~4",
+     "pages": [
+      12,
+      16
+     ]
+    },
+    {
+     "text": "The moratorium would be applicable for the sums insured of the first policy.",
+     "clause": "6~4",
+     "pages": [
+      12,
+      16
+     ]
+    },
+    {
+     "text": "Wherever, the sum insured is enhanced, completion of sixty continuous months would be applicable from the date of enhancement of sums insured only on the enhanced limits.",
+     "clause": "6~4",
+     "pages": [
+      12,
+      16
+     ]
+    },
+    {
+     "text": "The policies would however be subject to all limits, sub limits, co-payments, deductibles as per the policy contract.",
+     "clause": "6~4",
+     "pages": [
+      12,
+      16
+     ]
+    },
+    {
+     "text": "The accrued credits gained under the ported and migrated policies shall be counted for the purpose of calculating the Moratorium period.",
+     "clause": "6~4",
+     "pages": [
+      12,
+      16
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "room_rent",
+   "status": "ok",
+   "found": {
+    "percent": 2.0,
+    "max_rs": 5000
+   },
+   "expected": {
+    "percent": 2,
+    "max_rs": 5000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "1. Room Rent, Boarding, Nursing Expenses all-inclusive as provided by the Hospital / Nursing Home up to 2% of the sum insured subject to maximum of Rs.5000 /- per day.",
+     "clause": "1",
+     "pages": [
+      19,
+      19
+     ]
+    },
+    {
+     "text": "i. Room Rent, Boarding, Nursing Expenses as provided by the Hospital / Nursing Home up to 2% of the sum insured subject to maximum of Rs.5000 /-, per day.",
+     "clause": "53",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "text": "40. Room Rent means the amount charged by a hospital towards Room and Boarding expenses and shall include the associated medical expenses.",
+     "clause": "40",
+     "pages": [
+      5,
+      5
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "icu",
+   "status": "ok",
+   "found": {
+    "percent": 5.0,
+    "max_rs": 10000
+   },
+   "expected": {
+    "percent": 5,
+    "max_rs": 10000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "ii. Intensive Care Unit (ICU)/ Intensive Cardiac Care Unit (ICCU) expenses up to 5% of sum insured subject to maximum of Rs. 10,000/- per day.",
+     "clause": "53",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "text": "24. ICU (Intensive Care Unit) Charges means the amount charged by a Hospital towards ICU expenses which shall include the expenses for ICU bed, general medical support services provided to any ICU patient including monitoring devices, critical care nursing and intensivist charges.",
+     "clause": "24",
+     "pages": [
+      4,
+      4
+     ]
+    },
+    {
+     "text": "2. Intensive Care Unit (ICU) charges / Intensive Cardiac Care Unit (ICCU) charges all- inclusive as provided by the Hospital / Nursing Home up to 5% of the sum insured subject to maximum of Rs. 10,000/-, per day",
+     "clause": "2",
+     "pages": [
+      19,
+      21
+     ]
+    },
+    {
+     "text": "2. In case of admission to a room/ICU/ICCU at rates exceeding the aforesaid limits, the reimbursement/payment of all other expenses incurred at the Hospital, with the exception of (a) cost of pharmacy and consumables, (b) cost of implants and medical devices, (c) cost of diagnostics, shall be effected in the same proportion as the admissible rate per day bears to the actual rate per day of Room Rent/ICU/ICCU charges.",
+     "clause": "2",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "text": "23. Intensive Care Unit means an identified section, ward or wing of a hospital which is under the constant supervision of a dedicated medical practitioner(s), and which is specially equipped for the continuous monitoring and treatment of patients who are in a critical condition, or require life support facilities and where the level of care and supervision is considerably more sophisticated and intensive than in the ordinary and other wards.",
+     "clause": "23",
+     "pages": [
+      4,
+      4
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "cataract",
+   "status": "ok",
+   "found": {
+    "percent": 25.0,
+    "max_rs": 40000
+   },
+   "expected": {
+    "percent": 25,
+    "max_rs": 40000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "3. Cataract Treatment The Company shall indemnify medical expenses incurred for treatment of Cataract, subject to a limit of 25% of Sum Insured or Rs.40,000/-, whichever is lower, per each eye in one policy year.",
+     "clause": "3",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "Cataract Treatment Up to 25% of Sum insured or Rs.40,000/-, whichever is lower, per eye, under one policy year.",
+     "clause": "2",
+     "pages": [
+      19,
+      21
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "copay_percent",
+   "status": "ok",
+   "found": 5.0,
+   "expected": 5,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "10. Co-payment means a cost sharing requirement under a health insurance policy that provides that the policyholder/insured will bear a specified percentage of the admissible claims amount.",
+     "clause": "10",
+     "pages": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "c. Co-payment Each and every claim under the Policy shall be subject to a Co-payment of 5% applicable to claim amount admissible and payable as per the terms and conditions of the Policy.",
+     "clause": "3",
+     "pages": [
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The amount payable shall be after deduction of the co-payment.",
+     "clause": "3",
+     "pages": [
+      18,
+      19
+     ]
+    },
+    {
+     "text": "The policies would however be subject to all limits, sub limits, co-payments, deductibles as per the policy contract.",
+     "clause": "6~4",
+     "pages": [
+      12,
+      16
+     ]
+    },
+    {
+     "text": "Co Pay 5% co pay on all claims",
+     "clause": "2",
+     "pages": [
+      19,
+      21
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "pre_hospitalisation_days",
+   "status": "ok",
+   "found": 30,
+   "expected": 30,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "Pre Hospitalisation For 30 days prior to the date of hospitalization",
+     "clause": "1",
+     "pages": [
+      19,
+      19
+     ]
+    },
+    {
+     "text": "35. Pre-hospitalisation Medical Expenses means medical expenses incurred during the period of 30days preceding the hospitalisation of the Insured Person, provided that: i. Such Medical Expenses are incurred for the same condition for which the Insured Person's Hospitalisation was required, and ii. The In-patient Hospitalisation claim for such Hospitalisation is admissible by the Insurance Company.",
+     "clause": "35",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "text": "4. Pre-Hospitalization The company shall indemnify pre-hospitalization medical expenses incurred, related to an admissible hospitalization requiring inpatient care, for a fixed period of 30 days prior to the date of admissible hospitalization covered under the policy.",
+     "clause": "3",
+     "pages": [
+      6,
+      9
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "post_hospitalisation_days",
+   "status": "ok",
+   "found": 60,
+   "expected": 60,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "36. Post-hospitalisation Medical Expenses means medical expenses incurred during the period of 60 days immediately after the insured person is discharged from the hospital provided that: i. Such Medical Expenses are for the same condition for which the insured person’s hospitalisation was required, and ii. The inpatient hospitalisation claim for such hospitalisation is admissible by the Insurance Company.",
+     "clause": "36",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "text": "Post Hospitalisation For 60 days from the date of discharge from the hospital",
+     "clause": "1",
+     "pages": [
+      19,
+      19
+     ]
+    },
+    {
+     "text": "5. Post Hospitalisation The company shall indemnify post hospitalization medical expenses incurred, related to an admissible hospitalization requiring inpatient care, for a fixed period of 60 days from the date of discharge from the hospital, following an admissible hospitalization covered under the policy.",
+     "clause": "3",
+     "pages": [
+      6,
+      9
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "ambulance_rs",
+   "status": "ok",
+   "found": 2000,
+   "expected": 2000,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "v. Expenses incurred on road Ambulance subject to a maximum of Rs.2000/- per hospitalisation.",
+     "clause": "1.1",
+     "pages": [
+      6,
+      6
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "cumulative_bonus",
+   "status": "ok",
+   "found": {
+    "per_year_percent": 5.0,
+    "max_percent": 50.0
+   },
+   "expected": {
+    "per_year_percent": 5,
+    "max_percent": 50
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "II. CUMULATIVE BONUS (CB)",
+     "clause": "3~2",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "Cumulative Bonus will be increased by 5% in respect of each claim free policy year (where no claims are reported), provided the policy is renewed with the company without a break subject to maximum of 50% of the sum insured under the current policy year.",
+     "clause": "3~2",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "If a claim is made in any particular year, the cumulative bonus accrued shall be reduced at the same rate at which it has accrued.",
+     "clause": "3~2",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "However, sum insured will be maintained and will not be reduced in the policy year.",
+     "clause": "3~2",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "i. In case where the policy is on individual basis, the CB shall be added and available individually to the insured person if no claim has been reported.",
+     "clause": "3~2",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "CB shall reduce only in case of claim from the same Insured Person.",
+     "clause": "3~2",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "ii. In case where the policy is on floater basis, the CB shall be added and available to the family on floater basis, provided no claim has been reported from any member of the family.",
+     "clause": "3~2",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "CB shall reduce in case of claim from any of the Insured Persons.",
+     "clause": "3~2",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "iii. CB shall be available only if the Policy is renewed/ premium paid within the Grace Period.",
+     "clause": "3~2",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "iv. If the Insured Persons in the expiring policy are covered on an individual basis as specified in the Policy Schedule and there is an accumulated CB for such Insured Person under the expiring policy, and such expiring policy has been Renewed on a floater policy basis as specified in the Policy Schedule then the CB to be carried forward for credit in such Renewed Policy shall be the one that is applicable to the lowest among all the Insured Persons",
+     "clause": "3~2",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "v. In case of floater policies where Insured Persons Renew their expiring policy by splitting the Sum Go Digit General Insurance Limited Arogya Sanjeevani Policy, Go Digit - Policy Wording (GODHLIP24179V022324) Page 8 of 25 Insured into two or more floater policies / individual policies or in cases where the policy is split due to the child attaining the age of 25 years, the CB of the expiring policy shall be apportioned to such Renewed Policies in the proportion of the Sum Insured of each Renewed Policy",
+     "clause": "3~2",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "vi. If the Sum Insured has been reduced at the time of Renewal, the applicable CB shall be reduced in the same proportion to the Sum Insured in current Policy.",
+     "clause": "3~2",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "vii. If the Sum Insured under the Policy has been increased at the time of Renewal the CB shall be calculated on the Sum Insured of the last completed Policy Year.",
+     "clause": "3~2",
+     "pages": [
+      6,
+      9
+     ]
+    },
+    {
+     "text": "Sum Insured and Cumulative Go Digit General Insurance Limited Arogya Sanjeevani Policy, Go Digit - Policy Wording (GODHLIP24179V022324) Page 6 of 25 Bonus represents the maximum, total and cumulative liability for any and all claims made under the Policy, in respect of that Insured Person (on Individual basis) or all Insured Persons (on Floater basis) during the Policy Year.",
+     "clause": "51",
+     "pages": [
+      5,
+      6
+     ]
+    },
+    {
+     "text": "Cumulative bonus Increase in the sum insured by 5% in respect of each claim free year subject to a maximum of 50% of SI.",
+     "clause": "2",
+     "pages": [
+      19,
+      21
+     ]
+    },
+    {
+     "text": "In the event of claim the cumulative bonus shall be reduced at the same rate.",
+     "clause": "2",
+     "pages": [
+      19,
+      21
+     ]
+    },
+    {
+     "text": "The Company shall indemnify medical expenses incurred for Hospitalization of the Insured Person during the Policy year, up to the Sum Insured and Cumulative Bonus specified in the policy schedule, for, i.",
+     "clause": "53",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "text": "11. Cumulative Bonus means any increase or addition in the Sum Insured granted by the insurer without an associated increase in premium.",
+     "clause": "11",
+     "pages": [
+      3,
+      3
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "entry_age",
+   "status": "unreadable",
+   "found": null,
+   "expected": {
+    "min_years": 18,
+    "max_years": 65
+   },
+   "unquoted": [],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "Policy can be availed by persons From the age of 18 years.",
+     "clause": "1",
+     "pages": [
+      19,
+      19
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "deductible",
+   "status": "unreadable",
+   "found": null,
+   "expected": "none",
+   "unquoted": [],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "The policies would however be subject to all limits, sub limits, co-payments, deductibles as per the policy contract.The accrued credits gained under the ported and migrated policies shall be counted for the purpose of calculating the Moratorium period.",
+     "clause": "6~4",
+     "pages": [
+      12,
+      16
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "godigit_arogya_sanjeevani_wording",
+   "rule": "sum_insured_range",
+   "status": "not_checked",
+   "found": null,
+   "expected": null,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "ped_waiting_months",
+   "status": "ok",
+   "found": [
+    36
+   ],
+   "expected": 36,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "6.1. Pre-Existing Diseases(Code- Excl01)",
+     "clause": "6.1",
+     "pages": [
+      8,
+      8
+     ]
+    },
+    {
+     "text": "a) Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with us.",
+     "clause": "6.1",
+     "pages": [
+      8,
+      8
+     ]
+    },
+    {
+     "text": "d) Coverage under the policy after the expiry of 36 months for any pre-existing disease is subject to the same being declared at the time of application and accepted by us.",
+     "clause": "6.1",
+     "pages": [
+      8,
+      8
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "specific_waiting_months",
+   "status": "deviation",
+   "found": [
+    48
+   ],
+   "expected": 36,
+   "unquoted": [
+    24,
+    36
+   ],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "ii. 48 Months waiting period",
+     "clause": "6.3",
+     "pages": [
+      8,
+      9
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "moratorium_months",
+   "status": "ok",
+   "found": [
+    60
+   ],
+   "expected": 60,
+   "unquoted": [
+    36
+   ],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "Wherever, the sum insured is enhanced, completion of sixty continuous months would be applicable from the date of enhancement of sums insured only on the enhanced limits.",
+     "clause": "7~4",
+     "pages": [
+      9,
+      12
+     ]
+    },
+    {
+     "text": "After completion of sixty continuous months under the policy (Including portability and migration) no look back to be applied.",
+     "clause": "7~4",
+     "pages": [
+      9,
+      12
+     ]
+    },
+    {
+     "text": "This period of sixty is called as moratorium period.",
+     "clause": "7~4",
+     "pages": [
+      9,
+      12
+     ]
+    },
+    {
+     "text": "The moratorium would be applicable for the sums insured of the first policy and subsequently completion of Sixty continuous months would be applicable from date of enhancement of sums insured only on the enhanced limits.",
+     "clause": "7~4",
+     "pages": [
+      9,
+      12
+     ]
+    },
+    {
+     "text": "After the expiry of Moratorium Period, no health insurance claim shall be contestable except for proven fraud and permanent exclusions specified in Policy Wording – Arogya Sanjeevani Policy, IFFCO-Tokio General Insurance Company Limited UIN: IFFHLIP20161V011920 Page 12 of 37 the policy contract.",
+     "clause": "7~4",
+     "pages": [
+      9,
+      12
+     ]
+    },
+    {
+     "text": "The policies would however be subject to all limits, sub limits, co-payments, deductibles as per the policy contract.",
+     "clause": "7~4",
+     "pages": [
+      9,
+      12
+     ]
+    },
+    {
+     "text": "8 Moratorium Period: After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no policy and claim shall be contestable by Us on grounds of non-disclosure, misrepresentation, except on grounds of established fraud.",
+     "clause": "7~3",
+     "pages": [
+      9,
+      12
+     ]
+    },
+    {
+     "text": "This period of sixty continuous months is called as moratorium period.",
+     "clause": "7~3",
+     "pages": [
+      9,
+      12
+     ]
+    },
+    {
+     "text": "The moratorium would be applicable for the sums insured of the first policy.",
+     "clause": "7~3",
+     "pages": [
+      9,
+      12
+     ]
+    },
+    {
+     "text": "iii.Moratorium Period",
+     "clause": "10.14",
+     "pages": [
+      15,
+      16
+     ]
+    },
+    {
+     "text": "iii. Moratorium Period",
+     "clause": "10.15",
+     "pages": [
+      16,
+      16
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 2
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "room_rent",
+   "status": "ok",
+   "found": {
+    "percent": 2.0,
+    "max_rs": 5000
+   },
+   "expected": {
+    "percent": 2,
+    "max_rs": 5000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "i. Room Rent, Boarding, Nursing Expenses as provided by the Hospital / Nursing Home up to 2% of the sum insured subject to maximum of Rs.5000/-, per day.",
+     "clause": "4.1",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "text": "1. Room Rent, Boarding, Nursing Expenses all inclusive as provided by the Hospital / Nursing Home up to 2% of the sum insured subject to maximum of Rs.5000/- per day.",
+     "clause": "1",
+     "pages": [
+      19,
+      37
+     ]
+    },
+    {
+     "text": "3.45. Room Rent means the amount charged by a hospital towards Room and Boarding expenses and shall include the associated medical expenses.",
+     "clause": "3.45",
+     "pages": [
+      6,
+      6
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "icu",
+   "status": "ok",
+   "found": {
+    "percent": 5.0,
+    "max_rs": 10000
+   },
+   "expected": {
+    "percent": 5,
+    "max_rs": 10000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "ii. Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expenses up to 5% of sum insured subject to maximum of Rs.10,000/- per day.",
+     "clause": "4.1",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "text": "3.26. ICU (Intensive Care Unit) Charges means the amount charged by a Hospital towards ICU expenses on a per day basis which shall include the expenses for ICU bed, general medical support services provided to any ICU patient including monitoring devices, critical care nursing and intensivist charges.",
+     "clause": "3.26",
+     "pages": [
+      4,
+      4
+     ]
+    },
+    {
+     "text": "2. In case of admission to a room/ICU/ICCU at rates exceeding the aforesaid limits, the reimbursement/payment of all other expenses incurred at the Hospital, with the exception of cost of medicines, shall be effected in the same proportion as the admissible rate per day bears to the actual rate per day of Room Rent/ICU/ICCU charges.",
+     "clause": "2",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "text": "2.Intensive Care Unit (ICU) charges/ Intensive Cardiac Care Unit (ICCU) charges all inclusive as provided by the Hospital / Nursing Home up to 5% of the sum insured subject to maximum of Rs.10,000/-, per day",
+     "clause": "1",
+     "pages": [
+      19,
+      37
+     ]
+    },
+    {
+     "text": "3.25. Intensive Care Unit means an identified section, ward or wing of a hospital which is under the constant supervision of a dedicated medical practitioner(s), and which is specially equipped for the continuous monitoring and treatment of patients who are in a critical condition, or require life support facilities and where the level of care and supervision is considerably more sophisticated and intensive than in the ordinary and other wards.",
+     "clause": "3.25",
+     "pages": [
+      4,
+      4
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "cataract",
+   "status": "ok",
+   "found": {
+    "percent": 25.0,
+    "max_rs": 40000
+   },
+   "expected": {
+    "percent": 25,
+    "max_rs": 40000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "4.3. Cataract Treatment The Company shall indemnify medical expenses incurred for treatment of Cataract, subject to a limit of 25% of Sum Insured orRs.40,000/-, whichever is lower, per each eye in one policy year.",
+     "clause": "4.3",
+     "pages": [
+      7,
+      7
+     ]
+    },
+    {
+     "text": "Cataract Treatment Up to 25% of Sum insured or Rs.40,000/-, whichever is lower, per eye, under one policy year.",
+     "clause": "1",
+     "pages": [
+      19,
+      37
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "copay_percent",
+   "status": "ok",
+   "found": 5.0,
+   "expected": 5,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "9.3 Co-payment Each and every claim under the Policy shall be subject to a Co-payment of 5% applicable to claim amount admissible and payable as per the terms and conditions of the Policy. The amount payable shall be after deduction of the co- payment.",
+     "clause": "9.3",
+     "pages": [
+      13,
+      13
+     ]
+    },
+    {
+     "text": "3.11. Co-payment means a cost sharing requirement under a health insurance policy that provides that the policyholder/insured will bear a specified percentage of the admissible claims amount. A co-payment does not reduce the Sum Insured.",
+     "clause": "3.11",
+     "pages": [
+      2,
+      2
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "pre_hospitalisation_days",
+   "status": "ok",
+   "found": 30,
+   "expected": 30,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "Pre Hospitalisation For 30 days prior to the date of hospitalization",
+     "clause": "1",
+     "pages": [
+      19,
+      19
+     ]
+    },
+    {
+     "text": "3.36. Pre-hospitalisation Medical Expenses means medical expenses incurred during the period of 30days preceding the hospitalisation of the Insured Person, provided that: i. Such Medical Expenses are incurred for the same condition for which the Insured Person’s Hospitalisation was required, and ii. The In-patient Hospitalisation claim for such Hospitalisation is admissible by the Insurance Company.",
+     "clause": "3.36",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "text": "4.4. Pre Hospitalization The company shall indemnify pre-hospitalization medical expenses incurred, related to an admissible hospitalization requiring inpatient care, for a fixed period of 30 days prior to the date of admissible hospitalization covered under the policy.",
+     "clause": "4.4",
+     "pages": [
+      7,
+      7
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "post_hospitalisation_days",
+   "status": "ok",
+   "found": 60,
+   "expected": 60,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "4.5. Post Hospitalisation The company shall indemnify post hospitalization medical expenses incurred, related to an admissible hospitalization requiring inpatient care, for a fixed period of 60 days from the date of discharge from the hospital, following an admissible hospitalization covered under the policy.",
+     "clause": "4.5",
+     "pages": [
+      7,
+      7
+     ]
+    },
+    {
+     "text": "3.37. Post-hospitalisation Medical Expenses means medical expenses incurred during the period of 60days immediately after the insured person is discharged from the hospital provided that: i. Such Medical Expenses are for the same condition for which the insured person’s hospitalisation was required, and ii. The inpatient hospitalisation claim for such hospitalisation is admissible by the Insurance Company.",
+     "clause": "3.37",
+     "pages": [
+      5,
+      5
+     ]
+    },
+    {
+     "text": "Post Hospitalisation For 60 days from the date of discharge from the hospital",
+     "clause": "1",
+     "pages": [
+      19,
+      19
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "ambulance_rs",
+   "status": "ok",
+   "found": 2000,
+   "expected": 2000,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "v. Expenses incurred on road Ambulance subject to a maximum of Rs.2000/- per hospitalisation.",
+     "clause": "4.1",
+     "pages": [
+      6,
+      6
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "cumulative_bonus",
+   "status": "ok",
+   "found": {
+    "per_year_percent": 5.0,
+    "max_percent": 50.0
+   },
+   "expected": {
+    "per_year_percent": 5,
+    "max_percent": 50
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "5 Cumulative Bonus (CB) Cumulative Bonus will be increased by 5% in respect of each claim free policy year (where no claims are reported), provided the policy is renewed with the company without a break subject to maximum of 50% of the sum insured under the current policy year.",
+     "clause": "5",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "If a claim is made in any particular year, the cumulative bonus accrued shall be reduced at the same rate at which it has accrued.",
+     "clause": "5",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "However, sum insured will be maintained and will not be reduced in the policy year.",
+     "clause": "5",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "i. In case where the policy is on individual basis, the CB shall be added and available individually to the insured person if no claim has been reported.",
+     "clause": "5",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "CB shall reduce only in case of claim from the same Insured Person.",
+     "clause": "5",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "ii. In case where the policy is on floater basis, the CB shall be added and available to the family on floater basis, provided no claim has been reported from any member of the family.",
+     "clause": "5",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "CB shall reduce in case of claim from any of the Insured Persons.",
+     "clause": "5",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "iii. CB shall be available only if the Policy is renewed/ premium paid within the Grace Period.",
+     "clause": "5",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "iv. If the Insured Persons in the expiring policy are covered on an individual basis as specified in the Policy Schedule and there is an accumulated CB for such Insured Person under the expiring policy, and such expiring policy has been Renewed on a floater policy basis as specified in the Policy Schedule then the CB to be carried forward for credit in such Renewed Policy shall be the one that is applicable to the lowest among all the Insured Persons",
+     "clause": "5",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "v. In case of floater policies where Insured Persons Renew their expiring policy by splitting the Sum Insured in to two or more floater policies/individual policies or in cases where the policy is split due to the child attaining the age of 25 years, the CB of the expiring policy shall be apportioned to such Renewed Policies in the proportion of the Sum Insured of each Renewed Policy",
+     "clause": "5",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "vi. If the Sum Insured has been reduced at the time of Renewal, the applicable CB shall be reduced in the same proportion to the Sum Insured in current Policy.",
+     "clause": "5",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "vii. If the Sum Insured under the Policy has been increased at the time of Renewal the CB shall be calculated on the Sum Insured of the last completed Policy Year.",
+     "clause": "5",
+     "pages": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Sum Insured and Cumulative Bonus represents the maximum, total and cumulative liability for any and all claims made under the Policy, in respect of that Insured Person (on Individual basis) or all Insured Persons (on Floater basis) during the Policy Year.",
+     "clause": "3.47",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "text": "Cumulative bonus Increase in the sum insured by 5% in respect of each claim free year subject to a maximum of 50% of SI.",
+     "clause": "1",
+     "pages": [
+      19,
+      37
+     ]
+    },
+    {
+     "text": "In the event of claim the cumulative bonus shall be reduced at the same rate.",
+     "clause": "1",
+     "pages": [
+      19,
+      37
+     ]
+    },
+    {
+     "text": "Upon exhaustion of sum insured and cumulative bonus, for the policy year.",
+     "clause": "2",
+     "pages": [
+      15,
+      15
+     ]
+    },
+    {
+     "text": "The Company shall indemnify medical expenses incurred for Hospitalization of the Insured Person during the Policy year, up to the Sum Insured and Cumulative Bonus specified in the policy schedule, for, i. Room Rent, Boarding, Nursing Expenses as provided by the Hospital / Nursing Home up to 2% of the sum insured subject to maximum of Rs.5000/-, per day. ii. Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expenses up to 5% of sum insured subject to maximum of Rs.10,000/- per day. iii. Surgeon, Anesthetist, Medical Practitioner, Consultants, Specialist Fees whether paid directly to the treating doctor / surgeon or to the hospital iv. Anesthesia, blood, oxygen, operation theatre charges, surgical appliances, medicines and drugs, cost of organ, costs towards diagnostics, diagnostic imaging modalities and such similar other expenses.",
+     "clause": "4.1",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "text": "Maximum liability of the Company under all such Claims during each Policy Year shall be the Sum Insured (Individual or Floater) opted and Cumulative Bonus (if any) specified in the Schedule.",
+     "clause": "2",
+     "pages": [
+      1,
+      1
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "entry_age",
+   "status": "ok",
+   "found": {
+    "min_years": 18,
+    "max_years": 65
+   },
+   "expected": {
+    "min_years": 18,
+    "max_years": 65
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "Policy can be availed by persons between the age of 18 years and 65years, as Proposer.",
+     "clause": "1",
+     "pages": [
+      19,
+      19
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "deductible",
+   "status": "unreadable",
+   "found": null,
+   "expected": "none",
+   "unquoted": [],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "The policies would however be subject to all limits, sub limits, co-payments, deductibles as per the policy contract.",
+     "clause": "7~4",
+     "pages": [
+      9,
+      12
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "iffcotokio_arogya_sanjeevani_wording",
+   "rule": "sum_insured_range",
+   "status": "not_checked",
+   "found": null,
+   "expected": null,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_wording",
+   "rule": "ped_waiting_months",
+   "status": "deviation",
+   "found": [
+    48
+   ],
+   "expected": 36,
+   "unquoted": [
+    24,
+    300
+   ],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "a)Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 48 months of continuous coverage after the date of inception of the ﬁrst policy with us.",
+     "clause": "3.45",
+     "pages": [
+      3,
+      5
+     ]
+    },
+    {
+     "text": "6.1. Pre-Existing Diseases(Code- Excl01)",
+     "clause": "3.45~2",
+     "pages": [
+      3,
+      5
+     ]
+    },
+    {
+     "text": "c)If the Insured Person is continuously covered without any break as deﬁned under the portability norms of the extant IRDAI (Health Insurance) Regulations then waiting period for the same would be reduced to the extent of prior coverage.",
+     "clause": "3.45~2",
+     "pages": [
+      3,
+      5
+     ]
+    },
+    {
+     "text": "d)Coverage under the policy after the expiry of 48 months for any pre-existing disease is subject to the same being declared at the time of application and accepted by us.",
+     "clause": "3.45~2",
+     "pages": [
+      3,
+      5
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_wording",
+   "rule": "specific_waiting_months",
+   "status": "deviation",
+   "found": [
+    24,
+    48
+   ],
+   "expected": 36,
+   "unquoted": [],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "6.3. Speciﬁc Waiting Period: (Code- Excl02)",
+     "clause": "3.45~3",
+     "pages": [
+      3,
+      5
+     ]
+    },
+    {
+     "text": "a)Expenses related to the treatment of the following listed conditions, surgeries/treatments shall be excluded until the expiry of 24/48 months of continuous coverage, as may be the case after the date of inception of the ﬁrst policy with the insurer.",
+     "clause": "3.45~3",
+     "pages": [
+      3,
+      5
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_wording",
+   "rule": "moratorium_months",
+   "status": "deviation",
+   "found": [
+    96
+   ],
+   "expected": 60,
+   "unquoted": [],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "After completion of eight continuous years under this policy no look back would be applied.",
+     "clause": "7.18",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "text": "This period of eight years is called as moratorium period.",
+     "clause": "7.18",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "text": "The moratorium would be applicable for the sums insured of the ﬁrst policy and subsequently completion of eight continuous years would be applicable from date of enhancement of sums insured only on the enhanced limits.",
+     "clause": "7.18",
+     "pages": [
+      6,
+      6
+     ]
+    },
+    {
+     "text": "After the expiry of Moratorium Period no claim under this policy shall be contestable except for proven fraud and permanent exclusions speciﬁed in the policy contract.",
+     "clause": "7.18",
+     "pages": [
+      6,
+      6
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_wording",
+   "rule": "room_rent",
+   "status": "ok",
+   "found": {
+    "percent": 2.0,
+    "max_rs": 5000
+   },
+   "expected": {
+    "percent": 2,
+    "max_rs": 5000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "I. Room Rent, Boarding, Nursing Expenses as provided by the Hospital / Nursing Home up to 2% of the sum insured subject to maximum of Rs.5000/-, per day.",
+     "clause": "4",
+     "pages": [
+      3,
+      3
+     ]
+    },
+    {
+     "text": "1.Room Rent, Boarding, Nursing Expenses all inclusive as provided by the Hospital / Nursing Home up to 2% of the sum insured subject to maximum of Rs. 5000/- per day.",
+     "clause": "1",
+     "pages": [
+      9,
+      13
+     ]
+    },
+    {
+     "text": "3.47. Room Rent means the amount charged by a hospital towards Room and Boarding expenses and shall include the associated medical expenses.",
+     "clause": "3.47",
+     "pages": [
+      3,
+      3
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_wording",
+   "rule": "icu",
+   "status": "ok",
+   "found": {
+    "percent": 5.0,
+    "max_rs": 10000
+   },
+   "expected": {
+    "percent": 5,
+    "max_rs": 10000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "2. In case of admission to a room/ICU/ICCU at rates exceeding the aforesaid limits, the reimbursement/payment of all other expenses incurred at the Hospital, with the exception of cost of medicines, shall be eﬀected in the same proportion as the admissible rate per day bears to the actual rate per day of Room Rent/ICU/ICCU charges.",
+     "clause": "2",
+     "pages": [
+      3,
+      3
+     ]
+    },
+    {
+     "text": "ii.Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expenses up to 5% of sum insured subject to maximum of Rs.10,000/- per day.",
+     "clause": "2",
+     "pages": [
+      3,
+      3
+     ]
+    },
+    {
+     "text": "3.27. ICU (Intensive Care Unit) Charges means the amount charged by a Hospital towards ICU expenses on a per day basis which shall include the expenses for ICU bed, general medical support services provided to any ICU patient including monitoring devices, critical care nursing and intensivist charges.",
+     "clause": "3.27",
+     "pages": [
+      2,
+      2
+     ]
+    },
+    {
+     "text": "2.Intensive Care Unit (ICU) charges/ Intensive Cardiac Care Unit (ICCU) charges all inclusive as provided by the Hospital / Nursing Home up to 5% of the sum insured subject to maximum of Rs. 10,000/-, per day",
+     "clause": "1",
+     "pages": [
+      9,
+      13
+     ]
+    },
+    {
+     "text": "3.26. Intensive Care Unit means an identiﬁed section, ward or wing of a hospital which is under the constant supervision of a dedicated medical practitioner(s), and which is specially equipped for the continuous monitoring and treatment of patients who are in a critical condition, or require life support facilities and where the level of care and supervision is considerably more sophisticated and intensive than in the ordinary and other wards.",
+     "clause": "3.26",
+     "pages": [
+      2,
+      2
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_wording",
+   "rule": "cataract",
+   "status": "ok",
+   "found": {
+    "percent": 25.0,
+    "max_rs": 40000
+   },
+   "expected": {
+    "percent": 25,
+    "max_rs": 40000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "The Company shall indemnify medical expenses incurred for treatment of Cataract, subject to a limit of 25% of Sum Insured orRs.40,000/-, whichever is lower, pereach eye in one policy year.",
+     "clause": "3.48",
+     "pages": [
+      3,
+      3
+     ]
+    },
+    {
+     "text": "Up to 25% of Sum insured or Rs. 40,000/-, whichever is lower, per eye, under one policy year.",
+     "clause": "1",
+     "pages": [
+      9,
+      13
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_wording",
+   "rule": "copay_percent",
+   "status": "ok",
+   "found": 5.0,
+   "expected": 5,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "3.11. Co-payment means a cost sharing requirement under a health insurance policy that provides that the policyholder/insured will bear a speciﬁed percentage of the admissible claims amount.",
+     "clause": "3.11",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Each and every claim under the Policy shall be subject to a Copayment of 5% applicable to claim amount admissible and payable as per the terms and conditions of the Policy.",
+     "clause": "7.20~2",
+     "pages": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "Provided further that, any amount payable under the policy shall be subject to the terms of coverage (including any co-pay, sub limits), exclusions, conditions and deﬁnitions contained herein.",
+     "clause": "2",
+     "pages": [
+      1,
+      1
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 2
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_wording",
+   "rule": "pre_hospitalisation_days",
+   "status": "ok",
+   "found": 30,
+   "expected": 30,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "3.38. Pre-hospitalisation Medical Expenses means medical expenses incurred during the period of 30days preceding the hospitalisation of the Insured Person, provided that:",
+     "clause": "3.38",
+     "pages": [
+      3,
+      3
+     ]
+    },
+    {
+     "text": "30 days prior to the date of admissible hospitalization covered under the policy.",
+     "clause": "30",
+     "pages": [
+      3,
+      3
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_wording",
+   "rule": "post_hospitalisation_days",
+   "status": "ok",
+   "found": 60,
+   "expected": 60,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "The company shall indemnify post hospitalization medical expenses incurred, related to an admissible hospitalization requiring inpatient care, for a ﬁxed period of 60 days from the date of discharge from the hospital, following an admissible hospitalization covered under the policy.",
+     "clause": "30",
+     "pages": [
+      3,
+      3
+     ]
+    },
+    {
+     "text": "3.39. Post-hospitalisation Medical Expenses means medical expenses incurred during the period of 60days immediately after the insured person is discharged from the hospital provided that:",
+     "clause": "3.39",
+     "pages": [
+      3,
+      3
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_wording",
+   "rule": "ambulance_rs",
+   "status": "ok",
+   "found": 2000,
+   "expected": 2000,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "v. Expenses incurred on road Ambulance subject to a maximum of Rs.2000/- per hospitalisation.",
+     "clause": "3.48",
+     "pages": [
+      3,
+      3
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_wording",
+   "rule": "cumulative_bonus",
+   "status": "ok",
+   "found": {
+    "per_year_percent": 5.0,
+    "max_percent": 50.0
+   },
+   "expected": {
+    "per_year_percent": 5,
+    "max_percent": 50
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "Cumulative Bonus will be increased by 5% in respect of each claim free policy year (where no claims are reported), provided the policy is renewedwith the company without a break subject to maximum of 50% of the sum insured under the current policyyear.",
+     "clause": "3.45",
+     "pages": [
+      3,
+      5
+     ]
+    },
+    {
+     "text": "If a claim is made in any particular year, the cumulative bonus accrued shall be reduced at the same rate at which it has accrued.",
+     "clause": "3.45",
+     "pages": [
+      3,
+      5
+     ]
+    },
+    {
+     "text": "vii.If the Sum Insured under the Policy has been increased at the time of Renewal the CB shall be calculated on the Sum Insured of the last completed Policy Year.",
+     "clause": "3.45",
+     "pages": [
+      3,
+      5
+     ]
+    },
+    {
+     "text": "I. In case where the policy is on individual basis, the CB shall be added and available individually to the insured person if no claim has been reported. CB shall reduce only in case of claim from the same Insured Person.",
+     "clause": "3.45",
+     "pages": [
+      3,
+      5
+     ]
+    },
+    {
+     "text": "v. In case of ﬂoater policies where Insured Persons Renew their expiring policy by splitting the Sum Insured in to two or more ﬂoater policies/individual policies or in cases where the policy is split due to the child attaining the age of 25 years, the CB of the expiring policy shall be apportioned to such Renewed Policies in the proportion of the Sum Insured of each Renewed Policy",
+     "clause": "3.45",
+     "pages": [
+      3,
+      5
+     ]
+    },
+    {
+     "text": "Sum Insured and Cumulative Bonus represents the maximum, total and cumulative liability for any and all claims made under the Policy, in respect of that Insured Person (on Individual basis) or all Insured Persons (on Floater basis) during the Policy Year.",
+     "clause": "3.49",
+     "pages": [
+      3,
+      3
+     ]
+    },
+    {
+     "text": "Increase in the sum insured by 5% in respect of each claim free year subject to a maximum of 50% of SI.",
+     "clause": "1",
+     "pages": [
+      9,
+      13
+     ]
+    },
+    {
+     "text": "In the event of claim the cumulative bonus shall be reduced at the same rate.",
+     "clause": "1",
+     "pages": [
+      9,
+      13
+     ]
+    },
+    {
+     "text": "2.Upon exhaustion of sum insured and cumulative bonus, for the policy year.",
+     "clause": "10.14",
+     "pages": [
+      8,
+      8
+     ]
+    },
+    {
+     "text": "ii. Portability beneﬁt will be oﬀered to the extent of sum of previous sum insured and accrued bonus (as part of the base sum insured), portability beneﬁt shall not apply to any other additional increased Sum Insured.",
+     "clause": "10.15",
+     "pages": [
+      8,
+      8
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_wording",
+   "rule": "entry_age",
+   "status": "ok",
+   "found": {
+    "min_years": 18,
+    "max_years": 65
+   },
+   "expected": {
+    "min_years": 18,
+    "max_years": 65
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "Policy can be availed by persons between the age of 18 years and 65years, as Proposer.",
+     "clause": "1",
+     "pages": [
+      9,
+      13
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_wording",
+   "rule": "deductible",
+   "status": "unreadable",
+   "found": null,
+   "expected": "none",
+   "unquoted": [],
+   "needs_review": true,
+   "quotes": [],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_wording",
+   "rule": "sum_insured_range",
+   "status": "not_checked",
+   "found": null,
+   "expected": null,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "rule": "ped_waiting_months",
+   "status": "deviation",
+   "found": [
+    48
+   ],
+   "expected": 36,
+   "unquoted": [
+    24
+   ],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "Waiting period Pre-Existing Diseases - Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 48 months of continuous coverage after the date of inception of the first policy with us.",
+     "clause": "7.20",
+     "pages": [
+      7,
+      7
+     ]
+    },
+    {
+     "text": "6.1. Pre-Existing Diseases(Code- Excl01)",
+     "clause": "6.1",
+     "pages": [
+      24,
+      24
+     ]
+    },
+    {
+     "text": "a) Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 48 months of continuous coverage after the date of inception of the first policy with us.",
+     "clause": "6.1",
+     "pages": [
+      24,
+      24
+     ]
+    },
+    {
+     "text": "b) In case of enhancement of sum insured the exclusion shall apply afresh to the extent of sum insured increase.",
+     "clause": "6.1",
+     "pages": [
+      24,
+      24
+     ]
+    },
+    {
+     "text": "c) If the Insured Person is continuously covered without any break as defined under the portability norms of the extant IRDAI (Health Insurance) Regulations then waiting period for the same would be reduced to the extent of prior coverage.",
+     "clause": "6.1",
+     "pages": [
+      24,
+      24
+     ]
+    },
+    {
+     "text": "d) Coverage under the policy after the expiry of 48 months for any pre-existing disease is subject to the same being declared at the time of application and accepted by us.",
+     "clause": "6.1",
+     "pages": [
+      24,
+      24
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "rule": "specific_waiting_months",
+   "status": "deviation",
+   "found": [
+    24,
+    48
+   ],
+   "expected": 36,
+   "unquoted": [],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "ii. 48 Months waiting period",
+     "clause": "20",
+     "pages": [
+      25,
+      25
+     ]
+    },
+    {
+     "text": "6.3. Specific Waiting Period: (Code- Excl02)",
+     "clause": "6.3",
+     "pages": [
+      24,
+      25
+     ]
+    },
+    {
+     "text": "a) Expenses related to the treatment of the following listed conditions, surgeries/treatments shall be excluded until the expiry of 24/48 months of continuous coverage, as may be the case after the date of inception of the first policy with the insurer. This exclusion shall not be applicable for claims arising due to an accident.",
+     "clause": "6.3",
+     "pages": [
+      24,
+      25
+     ]
+    },
+    {
+     "text": "48 Month Waiting Period",
+     "clause": "48",
+     "pages": [
+      47,
+      47
+     ]
+    },
+    {
+     "text": "Specific Waiting Period - 24 Months waiting period - 1. Benign ENTdisorders 2. Tonsillectomy",
+     "clause": "7.20",
+     "pages": [
+      7,
+      7
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "rule": "moratorium_months",
+   "status": "deviation",
+   "found": [
+    96
+   ],
+   "expected": 60,
+   "unquoted": [],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "8. Moratorium Period: After completion of eight continuous years under this policy no look back would be applied.",
+     "clause": "8",
+     "pages": [
+      28,
+      28
+     ]
+    },
+    {
+     "text": "This period of eight years is called as moratorium period.",
+     "clause": "8",
+     "pages": [
+      28,
+      28
+     ]
+    },
+    {
+     "text": "The moratorium would be applicable for the sums insured of the first policy and subsequently completion of eight continuous years would be applicable from date of enhancement of sums insured only on the enhanced limits.",
+     "clause": "8",
+     "pages": [
+      28,
+      28
+     ]
+    },
+    {
+     "text": "After the expiry of Moratorium Period no claim under this policy shall be contestable except for proven fraud and permanent exclusions specified in the policy contract.",
+     "clause": "8",
+     "pages": [
+      28,
+      28
+     ]
+    },
+    {
+     "text": "The policies would however be subject to all limits, sub limits, co-payments as per the policy.",
+     "clause": "8",
+     "pages": [
+      28,
+      28
+     ]
+    },
+    {
+     "text": "Moratorium Period: After completion of eight continuous years under the policy no look back to be applied.",
+     "clause": "10.14",
+     "pages": [
+      14,
+      15
+     ]
+    },
+    {
+     "text": "This period of eight years is called as Moratorium period.",
+     "clause": "10.14",
+     "pages": [
+      14,
+      15
+     ]
+    },
+    {
+     "text": "The moratorium would be applicable for the sums insured of the first policy and subsequently completion of eight continuous years would be applicable from date f enhancement of sums insured only on the enhanced limits.",
+     "clause": "10.14",
+     "pages": [
+      14,
+      15
+     ]
+    },
+    {
+     "text": "After the expiry of Moratorium period no health insurance policy shall be contestable except for proven fraud and permanent exclusions specified in the policy contract.",
+     "clause": "10.14",
+     "pages": [
+      14,
+      15
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "rule": "room_rent",
+   "status": "ok",
+   "found": {
+    "percent": 2.0,
+    "max_rs": 5000
+   },
+   "expected": {
+    "percent": 2,
+    "max_rs": 5000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "i. Room Rent, Boarding, Nursing Expenses as provided by the Hospital / Nursing Home up to 2% of the sum insured subject to maximum of Rs.5000/-, per day.",
+     "clause": "4.1",
+     "pages": [
+      22,
+      22
+     ]
+    },
+    {
+     "text": "i) Room Rent, Boarding, Nursing Expenses as provided by the Hospital / Nursing Home up to 2% of the sum insured subject to maximum of Rs.5000/-, per day.",
+     "clause": "4.1",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Room Rent sub limit: 2 % of Sum Insured or maximum up to INR 5000/day whichever is lower",
+     "clause": "1",
+     "pages": [
+      46,
+      46
+     ]
+    },
+    {
+     "text": "1.Room Rent, Boarding, Nursing Expenses all inclusive as provided by the Hospital / Nursing Home up to 2% of the sum insured subject to maximum of Rs.5000/- per day.",
+     "clause": "1",
+     "pages": [
+      36,
+      46
+     ]
+    },
+    {
+     "text": "3.47. Room Rent means the amount charged by a hospital towards Room and Boarding expenses and shall include the associated medical expenses.",
+     "clause": "3.47",
+     "pages": [
+      21,
+      21
+     ]
+    },
+    {
+     "text": "1.Room Rent, Boarding, Nursing Expenses all inclusive as provided by the Hospital / Nursing Home up to 2% of the sum insured subject to maximum of Rs. 5000/- per day.",
+     "clause": "48",
+     "pages": [
+      8,
+      10
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "rule": "icu",
+   "status": "ok",
+   "found": {
+    "percent": 5.0,
+    "max_rs": 10000
+   },
+   "expected": {
+    "percent": 5,
+    "max_rs": 10000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "ii. Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expenses up to 5% of sum insured subject to maximum of Rs.10,000/- per day.",
+     "clause": "4.1",
+     "pages": [
+      22,
+      22
+     ]
+    },
+    {
+     "text": "ii) Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expenses up to 5% of sum insured subject to maximum of Rs.10,000/- per day.",
+     "clause": "4.1",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "2) In case of admission to a room/ICU/ICCU at rates exceeding the aforesaid limits, the reimbursement/payment of all other expenses incurred at the Hospital, with the exception of cost of medicines, shall be effected in the same proportion as the admissible rate per day bears to the actual rate per day of Room Rent/ICU/ICCU charges.",
+     "clause": "4.1",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "3.27. ICU (Intensive Care Unit) Charges means the amount charged by a Hospital towards ICU expenses on a per day basis which shall include the expenses for ICU bed, general medical support services provided to any ICU patient including monitoring devices, critical care nursing and intensivist charges.",
+     "clause": "3.27",
+     "pages": [
+      19,
+      19
+     ]
+    },
+    {
+     "text": "2.Intensive Care Unit (ICU) charges/ Intensive Cardiac Care Unit (ICCU) charges all inclusive as provided by the Hospital / Nursing Home up to 5% of the sum insured subject to maximum of Rs.10,000/-, per day",
+     "clause": "1",
+     "pages": [
+      36,
+      46
+     ]
+    },
+    {
+     "text": "2. In case of admission to a room/ICU/ICCU at rates exceeding the aforesaid limits, the reimbursement/payment of all other expenses incurred at the Hospital, with the exception of cost of medicines, shall be effected in the same proportion as the admissible rate per day bears to the actual rate per day of Room Rent/ICU/ICCU charges.",
+     "clause": "2",
+     "pages": [
+      22,
+      22
+     ]
+    },
+    {
+     "text": "ICU sub limit: 5 % of Sum Insured or maximum up to INR 10000/day whichever is lower",
+     "clause": "1",
+     "pages": [
+      46,
+      46
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "rule": "cataract",
+   "status": "ok",
+   "found": {
+    "percent": 25.0,
+    "max_rs": 40000
+   },
+   "expected": {
+    "percent": 25,
+    "max_rs": 40000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "4.3. Cataract Treatment The Company shall indemnify medical expenses incurred for treatment of Cataract, subject to a limit of 25% of Sum Insured orRs.40,000/-, whichever is lower, per each eye in one policy year.",
+     "clause": "4.3",
+     "pages": [
+      22,
+      22
+     ]
+    },
+    {
+     "text": "4.3. Cataract Treatment - The Company shall indemnify medical expenses incurred for treatment of Cataract, subject to a limit of 25% of Sum Insured orRs.40,000/-, whichever is lower, pereach eye in one policy year.",
+     "clause": "4.3",
+     "pages": [
+      3,
+      3
+     ]
+    },
+    {
+     "text": "Cataract Treatment Up to 25% of Sum insured or Rs.40,000/-, whichever is lower, per eye, under one policy year.",
+     "clause": "1",
+     "pages": [
+      36,
+      46
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "rule": "copay_percent",
+   "status": "ok",
+   "found": 5.0,
+   "expected": 5,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "3.11. Co-payment means a cost sharing requirement under a health insurance policy that provides that the policyholder/insured will bear a specified percentage of the admissible claims amount.",
+     "clause": "3.11",
+     "pages": [
+      18,
+      18
+     ]
+    },
+    {
+     "text": "Co-Payment - 5% co pay on all claims.",
+     "clause": "48",
+     "pages": [
+      8,
+      10
+     ]
+    },
+    {
+     "text": "II. Co-Payment (It is a specified amount/percentag e of the admissible claim amount to be paid by policyholder/insure d).",
+     "clause": "48",
+     "pages": [
+      8,
+      10
+     ]
+    },
+    {
+     "text": "9.3 Co-payment Each and every claim under the Policy shall be subject to a Copayment of 5% applicable to claim amount admissible and payable as per the terms and conditions of the Policy.",
+     "clause": "3",
+     "pages": [
+      29,
+      29
+     ]
+    },
+    {
+     "text": "The amount payable shall be after deduction of the copayment.",
+     "clause": "3",
+     "pages": [
+      29,
+      29
+     ]
+    },
+    {
+     "text": "Co-payment Each and every claim under the Policy shall be subject to a Copayment of 5% applicable to claim amount admissible and payable as per the terms and conditions of the Policy.",
+     "clause": "2~2",
+     "pages": [
+      10,
+      14
+     ]
+    },
+    {
+     "text": "The amount payable shall be after deduction of the copayment.",
+     "clause": "2~2",
+     "pages": [
+      10,
+      14
+     ]
+    },
+    {
+     "text": "Provided further that, any amount payable under the policy shall be subject to the terms of coverage (including any co-pay, sub limits), exclusions, conditions and definitions contained herein.",
+     "clause": "2",
+     "pages": [
+      16,
+      16
+     ]
+    }
+   ],
+   "rejected_quotes": 1,
+   "attempts": 2
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "rule": "pre_hospitalisation_days",
+   "status": "ok",
+   "found": 30,
+   "expected": 30,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "3.38. Pre-hospitalisation Medical Expenses means medical expenses incurred during the period of 30days preceding the hospitalisation of the Insured Person, provided that: i. Such Medical Expenses are incurred for the same condition for which the Insured Person’s Hospitalisation was required, and ii. The In-patient Hospitalisation claim for such Hospitalisation is admissible by the Insurance Company.",
+     "clause": "3.38",
+     "pages": [
+      20,
+      20
+     ]
+    },
+    {
+     "text": "Pre-hospitalisation Expenses 30 days",
+     "clause": "1",
+     "pages": [
+      46,
+      46
+     ]
+    },
+    {
+     "text": "4.4. Pre Hospitalization - The company shall indemnify pre-hospitalization medical expenses incurred, related to an admissible hospitalization requiring inpatient care, for a fixed period of 30 days prior to the date of admissible hospitalization covered under the policy.",
+     "clause": "4.4",
+     "pages": [
+      3,
+      3
+     ]
+    },
+    {
+     "text": "Pre Hospitalisation For 30 days prior to the date of hospitalization",
+     "clause": "1",
+     "pages": [
+      36,
+      46
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "rule": "post_hospitalisation_days",
+   "status": "ok",
+   "found": 60,
+   "expected": 60,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "4.5. Post Hospitalisation The company shall indemnify post hospitalization medical expenses incurred, related to an admissible hospitalization requiring inpatient care, for a fixed period of 60 days from the date of discharge from the hospital, following an admissible hospitalization covered under the policy.",
+     "clause": "4.5",
+     "pages": [
+      23,
+      23
+     ]
+    },
+    {
+     "text": "4.5. Post Hospitalisation - The company shall indemnify post hospitalization medical expenses incurred, related to an admissible hospitalization requiring inpatient care, for a fixed period of 60 days from the date of discharge from the hospital, following an admissible hospitalization covered under the policy.",
+     "clause": "4.5",
+     "pages": [
+      3,
+      4
+     ]
+    },
+    {
+     "text": "3.39. Post-hospitalisation Medical Expenses means medical expenses incurred during the period of 60days immediately after the insured person is discharged from the hospital provided that:",
+     "clause": "3.39",
+     "pages": [
+      20,
+      21
+     ]
+    },
+    {
+     "text": "Post-hospitalisation Expenses",
+     "clause": "1",
+     "pages": [
+      46,
+      46
+     ]
+    },
+    {
+     "text": "2. Reimbursement of post hospitalization expenses Within fifteen days from completion of post hospitalization treatment",
+     "clause": "1.2",
+     "pages": [
+      28,
+      29
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "rule": "ambulance_rs",
+   "status": "ok",
+   "found": 2000,
+   "expected": 2000,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "v. Expenses incurred on road Ambulance subject to a maximum of Rs.2000/- per hospitalisation.",
+     "clause": "4.1",
+     "pages": [
+      22,
+      22
+     ]
+    },
+    {
+     "text": "Emergency Local Road Ambulance Charges Subject to max INR 2,000 per Insured per Hospitalization",
+     "clause": "5",
+     "pages": [
+      47,
+      47
+     ]
+    },
+    {
+     "text": "v) Expenses incurred on road Ambulance subject to a maximum of Rs.2000/- per hospitalisation.",
+     "clause": "4.1",
+     "pages": [
+      1,
+      2
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "rule": "cumulative_bonus",
+   "status": "ok",
+   "found": {
+    "per_year_percent": 5.0,
+    "max_percent": 50.0
+   },
+   "expected": {
+    "per_year_percent": 5,
+    "max_percent": 50
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "Sum Insured and Cumulative Bonus represents the maximum, total and cumulative liability for any and all claims made under the Policy, in respect of that Insured Person (on Individual basis) or all Insured Persons (on Floater basis) during the Policy Year.",
+     "clause": "3.49",
+     "pages": [
+      21,
+      21
+     ]
+    },
+    {
+     "text": "Cumulative Bonus 5% every claim free year Max up to 50%",
+     "clause": "5",
+     "pages": [
+      47,
+      47
+     ]
+    },
+    {
+     "text": "5. Cumulative Bonus (CB)",
+     "clause": "5",
+     "pages": [
+      23,
+      24
+     ]
+    },
+    {
+     "text": "Cumulative Bonus will be increased by 5% in respect of each claim free policy year (where no claims are reported), provided the policy is renewed with the company without a break subject to maximum of 50% of the sum insured under the current policy year.",
+     "clause": "5",
+     "pages": [
+      23,
+      24
+     ]
+    },
+    {
+     "text": "If a claim is made in any particular year, the cumulative bonus accrued shall be reduced at the same rate at which it has accrued.",
+     "clause": "5",
+     "pages": [
+      23,
+      24
+     ]
+    },
+    {
+     "text": "2. Upon exhaustion of sum insured and cumulative bonus, for the policy year.",
+     "clause": "2",
+     "pages": [
+      32,
+      32
+     ]
+    },
+    {
+     "text": "Cumulative bonus Increase in the sum insured by 5% in respect of each claim free year subject to a maximum of 50% of SI.",
+     "clause": "1",
+     "pages": [
+      36,
+      46
+     ]
+    },
+    {
+     "text": "In the event of claim the cumulative bonus shall be reduced at the same rate.",
+     "clause": "1",
+     "pages": [
+      36,
+      46
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "rule": "entry_age",
+   "status": "ok",
+   "found": {
+    "min_years": 18,
+    "max_years": 65
+   },
+   "expected": {
+    "min_years": 18,
+    "max_years": 65
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "Policy can be availed by persons between the age of 18 years and 65years, as Proposer.",
+     "clause": "1",
+     "pages": [
+      36,
+      46
+     ]
+    },
+    {
+     "text": "Min Age at Entry Adult: 18 years & Dependent Child: 91 days",
+     "clause": "1~6",
+     "pages": [
+      36,
+      46
+     ]
+    },
+    {
+     "text": "Max Age at Entry 65 years",
+     "clause": "1~6",
+     "pages": [
+      36,
+      46
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "rule": "deductible",
+   "status": "ok",
+   "found": "none",
+   "expected": "none",
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "III. Deductible (It is a specified amount – up to which an insurance company will not pay any claim, and which will be deducted from total claim amount (if claim amount is more than the specified amount)",
+     "clause": "48",
+     "pages": [
+      8,
+      10
+     ]
+    },
+    {
+     "text": "Deductible - Deductible is not applicable in this product.",
+     "clause": "48",
+     "pages": [
+      8,
+      10
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01",
+   "rule": "sum_insured_range",
+   "status": "not_checked",
+   "found": "1 Year Plan Type Individual & Floater Sum Insured INR 1 L to 5 Lakh in multiples of 50000 In-Patient Treatment Expenses Room Rent sub limit: 2 % of Sum Insured or maximum up to INR 5000/day whichever is lower ICU sub limit: 5 % of Sum Insured or maximum up to INR 10000/day whichever is lower Day Car",
+   "expected": null,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "1 Year Plan Type Individual & Floater Sum Insured INR 1 L to 5 Lakh in multiples of 50000 In-Patient Treatment Expenses Room Rent sub limit: 2 % of Sum Insured or maximum up to INR 5000/day whichever is lower ICU sub limit: 5 % of Sum Insured or maximum up to INR 10000/day whichever is lower Day Care Treatment Covered Pre-hospitalisation Expenses 30 days Post-hospitalisation Expenses",
+     "clause": "1",
+     "pages": [
+      46,
+      46
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_doc2",
+   "rule": "ped_waiting_months",
+   "status": "deviation",
+   "found": [
+    48
+   ],
+   "expected": 36,
+   "unquoted": [],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "6.1. Pre-Existing Diseases (Code- Excl01) a) Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 48 months of continuous coverage after the date of inception of the first policy with us.",
+     "clause": "6.1",
+     "pages": [
+      14,
+      14
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_doc2",
+   "rule": "specific_waiting_months",
+   "status": "deviation",
+   "found": [
+    24,
+    48
+   ],
+   "expected": 36,
+   "unquoted": [],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "6.3. Specific Waiting Period: (Code- Excl02)",
+     "clause": "6.3",
+     "pages": [
+      14,
+      14
+     ]
+    },
+    {
+     "text": "a) Expenses related to the treatment of the following listed conditions, Surgeries/treatments shall be excluded until the expiry of 24/48 months of continuous coverage, as may be the case after the date of inception of the first policy with the insurer.",
+     "clause": "6.3",
+     "pages": [
+      14,
+      14
+     ]
+    },
+    {
+     "text": "48 months of continuous coverage",
+     "clause": "48",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "6.3 d. Specified surgeries/treatments/diseases are covered after specific waiting period of 48 months",
+     "clause": "48",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "ii. 48 Months waiting period",
+     "clause": "1",
+     "pages": [
+      14,
+      15
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_doc2",
+   "rule": "moratorium_months",
+   "status": "deviation",
+   "found": [
+    96
+   ],
+   "expected": 60,
+   "unquoted": [],
+   "needs_review": true,
+   "quotes": [
+    {
+     "text": "8. Moratorium Period: After completion of eight continuous years under this policy no look back would be applied, this period of eight years is called as moratorium period.",
+     "clause": "8",
+     "pages": [
+      18,
+      18
+     ]
+    },
+    {
+     "text": "The moratorium would be applicable for the sums insured of the first policy and subsequently completion of eight continuous years would be applicable from date of enhancement of sum insured only on the enhanced limits.",
+     "clause": "8",
+     "pages": [
+      18,
+      18
+     ]
+    },
+    {
+     "text": "After the expiry of Moratorium Period no claim under this policy shall be contestable except for proven fraud and permanent exclusions specified in the policy contract.",
+     "clause": "8",
+     "pages": [
+      18,
+      18
+     ]
+    },
+    {
+     "text": "The policies would however be subject to all limits, sub limits, co-payments as per the policy.",
+     "clause": "8",
+     "pages": [
+      18,
+      18
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_doc2",
+   "rule": "room_rent",
+   "status": "ok",
+   "found": {
+    "percent": 2.0,
+    "max_rs": 5000
+   },
+   "expected": {
+    "percent": 2,
+    "max_rs": 5000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "i. Room Rent, Boarding, Nursing Expenses as provided by the Hospital / Nursing Home up to 2% of the sum insured subject to maximum of Rs.5000/ per day.",
+     "clause": "4.1",
+     "pages": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "1. Room Rent, Boarding, Nursing Expenses all-inclusive as provided by the Hospital / Nursing Home up to 2% of the sum insured subject to maximum of Rs.5000/- per day.",
+     "clause": "1",
+     "pages": [
+      26,
+      34
+     ]
+    },
+    {
+     "text": "3.47. Room Rent means the amount charged by a hospital towards Room and Boarding expenses and shall include the associated medical expenses.",
+     "clause": "3.47",
+     "pages": [
+      11,
+      11
+     ]
+    },
+    {
+     "text": "a. Room Rent - Up to 2% of Sl, subject to max of INR 5,000 per day",
+     "clause": "48",
+     "pages": [
+      1,
+      2
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_doc2",
+   "rule": "icu",
+   "status": "ok",
+   "found": {
+    "percent": 5.0,
+    "max_rs": 10000
+   },
+   "expected": {
+    "percent": 5,
+    "max_rs": 10000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "3.27.ICU (Intensive Care Unit) Charges means the amount charged by a Hospital towards ICU expenses on a per day basis which shall include the expenses for lCU bed, general medical support services provided to any ICU patient including monitoring devices, critical care nursing and intensivist charges.",
+     "clause": "3.22~2",
+     "pages": [
+      8,
+      9
+     ]
+    },
+    {
+     "text": "ii. Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expenses up to 5% of sum insured subject to maximum of Rs.10,000/- per day.",
+     "clause": "4.1",
+     "pages": [
+      11,
+      12
+     ]
+    },
+    {
+     "text": "2.1ntensive Care Unit (ICU) charges/ Intensive Cardiac Care Unit (ICCU) charges all- inclusive as provided by the Hospital / Nursing Home up to 5% of the sum insured subject to maximum of Rs. 10,000/-, per day.",
+     "clause": "1",
+     "pages": [
+      26,
+      34
+     ]
+    },
+    {
+     "text": "2. In case of admission to a room/ICU/ICCU at rates exceeding the aforesaid limits, the reimbursement/payment of all other expenses incurred at the Hospital, with the exception of cost of medicines, shall be effected in the same proportion as the admissible rate per day bears to the actual rate per day of Room Rent/ ICU/ICCU charges.",
+     "clause": "2",
+     "pages": [
+      12,
+      12
+     ]
+    },
+    {
+     "text": "b. ICU charges - Up to 5% of Sl subject to max of INR 10,000 per day.",
+     "clause": "48",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "c. In case Room/lCU/lCCU rent exceeds the limits specified the claim shall be subject to the proportionate deduction.",
+     "clause": "48",
+     "pages": [
+      1,
+      2
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_doc2",
+   "rule": "cataract",
+   "status": "ok",
+   "found": {
+    "percent": 25.0,
+    "max_rs": 40000
+   },
+   "expected": {
+    "percent": 25,
+    "max_rs": 40000
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "4.3. Cataract Treatment The company shall indemnify medical expenses incurred for treatment of Cataract, subject to a limit of 25% of Sum Insured orRs.40,000/-, whichever is lower, per each eye in one policy year.",
+     "clause": "4.3",
+     "pages": [
+      12,
+      12
+     ]
+    },
+    {
+     "text": "Cataract Treatment Up to 25% of Sum insured or Rs.40,000/-, whichever is lower, per eye, under one policy year.",
+     "clause": "1",
+     "pages": [
+      26,
+      34
+     ]
+    },
+    {
+     "text": "ii. Cataract — Up to 25% of Sum Insured or Rs.40,000/- whichever is lower.",
+     "clause": "48",
+     "pages": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "i. Expenses incurred on treatment of cataract subject to the sub limits.",
+     "clause": "4.1.1",
+     "pages": [
+      12,
+      12
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_doc2",
+   "rule": "copay_percent",
+   "status": "ok",
+   "found": 5.0,
+   "expected": 5,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "9.3 Co-payment Each and every claim under the Policy shall be subject to a Co-payment of 5% applicable to claim amount admissible and payable as per the terms and conditions of the Policy. The amount payable shall be after deduction of the co-payment.",
+     "clause": "9.3",
+     "pages": [
+      19,
+      19
+     ]
+    },
+    {
+     "text": "3.11.Co-payment means a cost sharing requirement under a health insurance policy that provides SBI General Insurance Company Limited Arogya Sanjeevani Policy, SBI General Insurance Company Limited -Policy Wordings SBI General Insurance Company Limited I Corporate & Registered Office: 'Natraj', 301, Junction of Western Express Highway & Andheri - Kurla Road, Andheri (East), Mumbai - 400 069. |For more details on the risk factor, terms and conditions, please refer to the Sales Brochure and Policy Wordings carefully before concluding a sale. I For SBI General Insurance Company Limited IRDAI Reg. No. 144 dated 15/12/2009 | CIN: U66000MH2009PLC190546 | SBI Logo displayed belongs to State Bank of India and used by SBI General Insurance Co. Ltd. under license.| UIN : SBIHLIP20180V011920 Page 7 of 34 that the policyholder/insured will bear a specified percentage of the admissible claims amount. A co-payment does not reduce the Sum Insured.",
+     "clause": "3.10",
+     "pages": [
+      6,
+      7
+     ]
+    },
+    {
+     "text": "b. Each and every claim under the Policy shall be subject to a Co-payment of 5% applicable to claim amount admissible and payable as per the terms and conditions of the Policy",
+     "clause": "48",
+     "pages": [
+      1,
+      2
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_doc2",
+   "rule": "pre_hospitalisation_days",
+   "status": "ok",
+   "found": 30,
+   "expected": 30,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "3.38. Pre-hospitalisation Medical Expenses means medical expenses incurred during the period of 30days preceding the hospitalisation of the Insured Person, provided that: i. Such Medical Expenses are incurred for the same condition for which the Insured Person's Hospitalisation was required, and ii. The In-patient Hospitalisation claim for such Hospitalisation is admissible by the insurance Company",
+     "clause": "3.38",
+     "pages": [
+      10,
+      10
+     ]
+    },
+    {
+     "text": "Pre Hospitalisation For 30 days prior to the date of hospitalization",
+     "clause": "1",
+     "pages": [
+      26,
+      26
+     ]
+    },
+    {
+     "text": "4.4. Pre-Hospitalization The company shall indemnify pre-hospitalization medical expenses incurred, related to an admissible hospitalization requiring inpatient care, for a fixed period of 30 days prior to the date of admissible hospitalization covered under the policy.",
+     "clause": "4.4",
+     "pages": [
+      12,
+      12
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_doc2",
+   "rule": "post_hospitalisation_days",
+   "status": "ok",
+   "found": 60,
+   "expected": 60,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "4.5. Post Hospitalisation The company shall indemnify post hospitalization medical expenses incurred, related to an admissible hospitalization requiring inpatient care, for a fixed period of 60 days from the date of discharge from the hospital, following an admissible hospitalization covered under the policy.",
+     "clause": "4.5",
+     "pages": [
+      12,
+      12
+     ]
+    },
+    {
+     "text": "2. Reimbursement of post hospitalization expenses Within fifteen days from of post hospitalization treatment",
+     "clause": "1.2",
+     "pages": [
+      18,
+      18
+     ]
+    },
+    {
+     "text": "3.39. Post-hospitalisation Medical Expenses means medical expenses incurred during the period of 60days immediately after the insured person is discharged from the hospital provided that: i. Such Medical Expenses are for the same condition for which the insured person's hospitalisation was required, and ii. The inpatient hospitalisation claim for such hospitalisation is admissible by the Insurance Company",
+     "clause": "3.39",
+     "pages": [
+      10,
+      10
+     ]
+    },
+    {
+     "text": "Post Hospitalisation For 60 days from the date of discharge from the hospital",
+     "clause": "1",
+     "pages": [
+      26,
+      26
+     ]
+    },
+    {
+     "text": "2 Reimbursement of post hospitalization expenses Within fifteen days from completion of post hospitalization treatment",
+     "clause": "10",
+     "pages": [
+      2,
+      4
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_doc2",
+   "rule": "ambulance_rs",
+   "status": "ok",
+   "found": 2000,
+   "expected": 2000,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "f. Ambulance Charges: Expenses on road Ambulance subject to a maximum of Rs.2000/- per hospitalization.",
+     "clause": "front",
+     "pages": [
+      1,
+      1
+     ]
+    }
+   ],
+   "rejected_quotes": 1,
+   "attempts": 2
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_doc2",
+   "rule": "cumulative_bonus",
+   "status": "ok",
+   "found": {
+    "per_year_percent": 5.0,
+    "max_percent": 50.0
+   },
+   "expected": {
+    "per_year_percent": 5,
+    "max_percent": 50
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "Sum Insured and Cumulative Bonus represents the maximum, total and cumulative liability for any and all claims made under the Policy, in respect of that Insured Person (on Individual basis) or all insured Persons (on Floater basis) during the Policy Year.",
+     "clause": "3.49",
+     "pages": [
+      11,
+      11
+     ]
+    },
+    {
+     "text": "Cumulative bonus Increase in the sum insured by 5% in respect of each claim free year subject to a maximum of 50% of Sl. In the event of' claim the cumulative bonus shall be reduced at the same rate.",
+     "clause": "1",
+     "pages": [
+      26,
+      34
+     ]
+    },
+    {
+     "text": "5. Cumulative Bonus (CB) Cumulative Bonus will be increased by 5% in respect of each claim free policy year (where no claims are reported). provided the policy is renewed with the company without a break subject to maximum of 50% of the sum insured under the current policy year. If a claim is made in any particular year, the cumulative bonus accrued shall be reduced at the same rate at which it has accrued. However, sum insured will be maintained and will not be reduced in the policy year.",
+     "clause": "5",
+     "pages": [
+      13,
+      14
+     ]
+    },
+    {
+     "text": "i. In case where the policy is on individual basis, the CB shall be added and available individually to the insured person if no claim has been reported. CB shall reduce only in case of claim from the same Insured Person.",
+     "clause": "5",
+     "pages": [
+      13,
+      14
+     ]
+    },
+    {
+     "text": "ii. In case where the policy is on floater basis, the CB shall be added and available to the family on floater basis, provided no claim has been reported from any member of the family. CB shall reduce in case of claim from any of the insured Persons.",
+     "clause": "5",
+     "pages": [
+      13,
+      14
+     ]
+    },
+    {
+     "text": "iii. CB shall be available only if the Policy is renewed/ premium paid within the Grace Period.",
+     "clause": "5",
+     "pages": [
+      13,
+      14
+     ]
+    },
+    {
+     "text": "iv. If the insured Persons in the expiring policy are covered on an individual basis as specified in the Policy Schedule and there is an accumulated CB for Such insured Person under the expiring policy, and such expiring policy has been Renewed on a floater policy basis as specified in the Policy Schedule then the CB to be carried forward for credit in such Renewed Policy shall be the one that is applicable to the lowest among all the Insured Persons",
+     "clause": "5",
+     "pages": [
+      13,
+      14
+     ]
+    },
+    {
+     "text": "v. In case of floater policies where insured Persons Renew their expiring policy by splitting the Sum insured in to two or more floater policies/individual policies or in cases where the policy is split due to the child attaining the age of 25 years. the CB of the expiring policy shall be apportioned to such Renewed Policies in the proportion of the Sum Insured of each Renewed Policy",
+     "clause": "5",
+     "pages": [
+      13,
+      14
+     ]
+    },
+    {
+     "text": "2. Upon exhaustion of sum insured and cumulative bonus, for the policy year.",
+     "clause": "2",
+     "pages": [
+      22,
+      22
+     ]
+    },
+    {
+     "text": "vi. If the Sum Insured has been reduced at the time of Renewal, the applicable CB shall be reduced in the same proportion to the Sum Insured in current Policy.",
+     "clause": "5~2",
+     "pages": [
+      13,
+      14
+     ]
+    },
+    {
+     "text": "vii. If the Sum Insured under the Policy has been increased at the time of Renewal the CB shall be calculated on the Sum Insured of the last completed Policy Year",
+     "clause": "5~2",
+     "pages": [
+      13,
+      14
+     ]
+    },
+    {
+     "text": "viii. If a claim is made in the expiring Policy Year, and is notified to Us after the acceptance of Renewal premium any awarded CB shall be withdrawn",
+     "clause": "5~2",
+     "pages": [
+      13,
+      14
+     ]
+    },
+    {
+     "text": "3.12. Cumulative Bonus means any increase or addition in the Sum Insured granted by the insurer without an associated increase in premium.",
+     "clause": "3.12",
+     "pages": [
+      7,
+      7
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_doc2",
+   "rule": "entry_age",
+   "status": "ok",
+   "found": {
+    "min_years": 18,
+    "max_years": 65
+   },
+   "expected": {
+    "min_years": 18,
+    "max_years": 65
+   },
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [
+    {
+     "text": "Policy can be availed by persons between the age of 18 years and 65 years, as Proposer.",
+     "clause": "1",
+     "pages": [
+      26,
+      26
+     ]
+    }
+   ],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_doc2",
+   "rule": "deductible",
+   "status": "unreadable",
+   "found": null,
+   "expected": "none",
+   "unquoted": [],
+   "needs_review": true,
+   "quotes": [],
+   "rejected_quotes": 0,
+   "attempts": 1
+  },
+  {
+   "doc": "sbigeneral_arogya_sanjeevani_doc2",
+   "rule": "sum_insured_range",
+   "status": "not_checked",
+   "found": null,
+   "expected": null,
+   "unquoted": [],
+   "needs_review": false,
+   "quotes": [],
+   "rejected_quotes": 0,
+   "attempts": 1
+  }
+ ],
+ "evals": {
+  "retrieval": {
+   "pairs": 91,
+   "recall_at_k": {
+    "3": 1.0,
+    "6": 1.0,
+    "10": 1.0
+   },
+   "unanswerable": [
+    "bajajallianz_arogya_sanjeevani_wording: entry_age",
+    "godigit_arogya_sanjeevani_wording: entry_age",
+    "iffcotokio_arogya_sanjeevani_wording: entry_age",
+    "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01: entry_age",
+    "liberty_arogya_sanjeevani_wording: entry_age",
+    "liberty_arogya_sanjeevani_wording: deductible",
+    "sbigeneral_arogya_sanjeevani_doc2: entry_age",
+    "sbigeneral_arogya_sanjeevani_doc2: deductible",
+    "sbigeneral_arogya_sanjeevani_wording: entry_age",
+    "sbigeneral_arogya_sanjeevani_wording: deductible",
+    "tataaig_arogya_sanjeevani_cis: ped_waiting_months",
+    "tataaig_arogya_sanjeevani_cis: specific_waiting_months",
+    "tataaig_arogya_sanjeevani_cis: entry_age"
+   ]
+  },
+  "planted": null
+ }
+}

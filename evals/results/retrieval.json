@@ -1,0 +1,23 @@
+{
+ "pairs": 91,
+ "recall_at_k": {
+  "3": 1.0,
+  "6": 1.0,
+  "10": 1.0
+ },
+ "unanswerable": [
+  "bajajallianz_arogya_sanjeevani_wording: entry_age",
+  "godigit_arogya_sanjeevani_wording: entry_age",
+  "iffcotokio_arogya_sanjeevani_wording: entry_age",
+  "liberty_arogya_sanjeevani_cis_with_wording_2024-04-01: entry_age",
+  "liberty_arogya_sanjeevani_wording: entry_age",
+  "liberty_arogya_sanjeevani_wording: deductible",
+  "sbigeneral_arogya_sanjeevani_doc2: entry_age",
+  "sbigeneral_arogya_sanjeevani_doc2: deductible",
+  "sbigeneral_arogya_sanjeevani_wording: entry_age",
+  "sbigeneral_arogya_sanjeevani_wording: deductible",
+  "tataaig_arogya_sanjeevani_cis: ped_waiting_months",
+  "tataaig_arogya_sanjeevani_cis: specific_waiting_months",
+  "tataaig_arogya_sanjeevani_cis: entry_age"
+ ]
+}
