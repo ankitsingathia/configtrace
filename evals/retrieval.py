@@ -16,7 +16,7 @@ from configtrace.ingest import read_jsonl  # noqa: E402
 from configtrace.retrieve import Index  # noqa: E402
 from configtrace.rules import load_rules, normalise  # noqa: E402
 
-MONEY = r"(?:rs|inr|₹)"
+MONEY = r"(?:rs|inr|₹|`)"  # "`" is the rupee sign in the old Rupee Foradian font
 ANSWERS = {
     "ped_waiting_months": r"(?:pre-existing|ped).{0,250}?expiry of \d+",
     "specific_waiting_months": r"specific waiting period.{0,300}?\d+(?:/\d+)? ?months",
@@ -27,7 +27,7 @@ ANSWERS = {
     "copay_percent": r"co-?pay.{0,150}?\d+ ?%",
     "pre_hospitalisation_days": r"pre[- ]?hospitali[sz]ation.{0,150}?\d+ ?days",
     "post_hospitalisation_days": r"post[- ]?hospitali[sz]ation.{0,150}?\d+ ?days",
-    "ambulance_rs": rf"ambulance.{{0,100}}?{MONEY}",
+    "ambulance_rs": rf"ambulance.{{0,100}}?{MONEY}\W{{0,3}}\d[\d,]*",
     "cumulative_bonus": r"cumulative bonus.{0,250}?\d+ ?%",
     "entry_age": r"entry age.{0,150}?\d{2}",
     "deductible": r"deductible",

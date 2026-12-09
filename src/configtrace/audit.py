@@ -18,7 +18,7 @@ from pathlib import Path
 from langchain_google_genai import ChatGoogleGenerativeAI
 
 from .agent import Quotes, build_agent, finding
-from .ingest import read_jsonl
+from .ingest import Chunk, read_jsonl
 from .retrieve import Index
 from .rules import load_rules
 
@@ -32,8 +32,8 @@ def make_llm():
     return ChatGoogleGenerativeAI(model=model, max_retries=3, timeout=60).with_structured_output(Quotes)
 
 
-def audit_document(doc: str, agent, rules, concurrency: int) -> list[dict]:
-    index = Index(read_jsonl(CLAUSES / f"{doc}.jsonl"))
+def audit_document(doc: str, chunks: list[Chunk], agent, rules, concurrency: int = 4) -> list[dict]:
+    index = Index(chunks)
     states = agent.batch([{"rule": r, "index": index} for r in rules], {"max_concurrency": concurrency})
     return [finding(doc, s) for s in states]
 
@@ -51,7 +51,7 @@ def cli(argv: list[str] | None = None) -> None:
     agent, rules = build_agent(make_llm()), load_rules(ROOT / "data" / "rulebook.yaml")
     REPORTS.mkdir(parents=True, exist_ok=True)
     for doc in docs:
-        rows = audit_document(doc, agent, rules, int(os.environ.get("CONFIGTRACE_CONCURRENCY", "4")))
+        rows = audit_document(doc, read_jsonl(CLAUSES / f"{doc}.jsonl"), agent, rules, int(os.environ.get("CONFIGTRACE_CONCURRENCY", "4")))
         (REPORTS / f"{doc}.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
         flagged = [r for r in rows if r["needs_review"]]
         print(f"{doc}: {len(flagged)} of {len(rows)} need review")
